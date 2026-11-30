@@ -56,6 +56,15 @@ table.w{border-collapse:collapse;width:100%;font-size:14px}table.w th,table.w td
 .cage{font-size:34px;text-align:center;margin:6px 0;min-height:48px}
 footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mut)}
 #toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#202122;color:#fff;padding:8px 14px;border-radius:4px;display:none;z-index:30;font-size:13px}
+.paper{border:1px solid var(--ln);border-top:4px solid var(--lk);background:var(--bg2);margin:16px 0 26px;clear:both;font-family:Georgia,"Linux Libertine",serif}
+.paper .ph{padding:16px 24px 6px;text-align:center}.paper .ph .k{font:12px "Segoe UI",sans-serif;color:var(--mut)}
+.paper h2.pt{font:700 21px/1.3 Georgia,serif;border:0;margin:6px 0}.paper .au{font-size:14px;color:var(--mut);margin:0 0 6px}
+.paper .ab{margin:6px 24px 10px;padding:10px 16px;background:var(--bg);border:1px solid var(--ln);font-size:14.5px;text-align:justify}
+.paper .kw{margin:0 24px 10px;font-size:13px}.paper .tb{margin:0 24px 10px;display:flex;gap:8px;flex-wrap:wrap}
+.paper details{border:0;border-top:1px solid var(--ln);background:none;margin:0}.paper summary{font:700 16px Georgia,serif;padding:10px 24px}
+.paper details>div{padding:0 24px 14px;text-align:justify;line-height:1.75;max-width:78ch;margin:0 auto}
+.paper h4{margin:12px 0 4px;font-size:15px}.paper table.w{font-size:13px}.paper .fg{font-size:12.5px;color:var(--mut);text-align:left;margin:4px 0 10px}
+.paper ol.rf{font-size:13px;padding-left:20px}
 @media(max-width:860px){nav.side{display:none}main{padding:14px}.infobox{float:none;width:100%;margin:0 0 14px}}
 @media(prefers-reduced-motion:no-preference){.panel,.tl .d.on{animation:f .25s}@keyframes f{from{opacity:0}to{opacity:1}}}
 </style>
@@ -69,7 +78,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 </header>
 <div class="wrap">
 <nav class="side" aria-label="Navegação">
- <b>Navegação</b><a href="#top">Página principal</a><a href="#cronologia">Cronologia</a><a href="#hipoteses">Hipóteses</a><a href="#domesticado">Domesticação</a><a href="#missao">Missão</a>
+ <b>Navegação</b><a href="#top">Página principal</a><a href="#tecnico">Versão técnica</a><a href="#cronologia">Cronologia</a><a href="#hipoteses">Hipóteses</a><a href="#domesticado">Domesticação</a><a href="#missao">Missão</a>
  <b>Ferramentas</b><a href="#quiz">Teste: qual hipótese é você?</a><a href="#historico">Histórico de edições</a><a href="#discussao">Discussão</a>
  <b>Placar de leitura</b><div id="score" style="font-size:12px;color:var(--mut)">0 de 7 hipóteses visitadas</div>
 </nav>
@@ -78,6 +87,101 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 <h1>Enigma de Gueba</h1>
 <div class="sub">Origem: Wikigueba, a enciclopédia da jaula</div>
 <div class="hat">Se você procura o apartamento do condomínio Alamoana, veja <a href="#cronologia" data-go="cronologia">Cronologia</a>.</div>
+
+<section class="paper" id="tecnico" aria-label="Versão técnica">
+<div class="ph"><div class="k">Versão técnica · Working paper n.º 1 · Departamento de Estudos Madrugais</div>
+<h2 class="pt">O Enigma de Gueba: uma investigação sociocomportamental sobre os limites da submissão, a natureza do afeto e a possibilidade de uma jaula voluntária</h2>
+<p class="au">Pessoa, L.¹; Sobral, R.¹; Saymon¹; José Paulo² (relatos de campo)<br><span style="font-size:12px">¹ Congresso filosófico improvisado, aniversário de Lucas. ² Testemunha ocular da festa “GAME OVER”.</span></p></div>
+<div class="ab"><b>Resumo.</b> Investiga-se como um indivíduo pode demonstrar afeto, reconhecer situações potencialmente humilhantes, manifestar desconforto e, ainda assim, permanecer voluntariamente no ambiente que as produz. A partir de um triângulo social formado por Gabriel (“Gueba”), Kamilly (“Kami”) e Demóstenes (“Demo”), organizam-se os fatos, o Paradoxo de Gueba e sete escolas interpretativas. Aprofunda-se a <i>Hipótese do Gueba Domesticado</i>, que descreve a permanência como produto da convergência de sete mecanismos comportamentais, cognitivos e sociais. Conclui-se que o caso permanece aberto.</div>
+<p class="kw"><b>Palavras-chave:</b> domesticação; jaula voluntária; dissonância cognitiva; reforço intermitente; desamparo aprendido; pertencimento; Alamoana.</p>
+<div class="msg" style="margin:0 24px 10px;font-family:'Segoe UI',sans-serif;font-size:13px"><b>Nota de escopo.</b> Trabalho humorístico e especulativo. Os conceitos psicológicos são referências teóricas reais; sua aplicação ao caso é uma construção interpretativa, não um diagnóstico clínico de qualquer pessoa envolvida. Não há evidência de que todos os mecanismos descritos tenham ocorrido.</div>
+<div class="tb"><button class="btn" id="pall">Expandir todas as seções</button><button class="btn" id="pnone">Recolher</button></div>
+
+<details open><summary>1. Introdução e definição do problema</summary><div>
+<p>O caso pertence à categoria de fenômenos que não são solucionados pela ciência nem pela filosofia, mas debatidos por indivíduos embriagados em madrugadas intermináveis. O que começou como relação convencional transformou-se em fenômeno de proporções sociais, psicológicas e metafísicas, com a presença constante de Demo e a aparente tranquilidade de Gueba diante de situações progressivamente mais constrangedoras.</p>
+<p>O <b>Enigma de Gueba</b> é definido como a contradição entre três elementos: (i) a demonstração de afeto e comprometimento romântico por Gueba; (ii) a existência de situações constrangedoras e incompatíveis com suas expectativas declaradas de relacionamento; (iii) sua permanência no ambiente social em que tais situações ocorriam. O problema não é ele ter sido rejeitado ou traído, mas a distância entre a reação esperada e a observada. A sequência pedido de casamento, recusa, viagem e convivência é particularmente relevante.</p></div></details>
+
+<details><summary>2. Materiais: ocorrências e o problema do Airbnb</summary><div>
+<p><b>2.1 Formação do triângulo.</b> Demo e Kami se conheceram pelo Tinder e criaram amizade próxima; Demo apresentou-a ao melhor amigo, Gabriel, e o namoro foi assumido cerca de duas semanas depois. Demo ocupava posição central na vida social de ambos, sobretudo na de Gueba. O apartamento de Demo, no condomínio Alamoana, tornou-se cenário principal: Kami o frequentava sem Gueba, dormia lá, bebia com Demo e usava roupas dele. Registraram-se dois episódios emblemáticos: Kami sozinha na cama de Demo com uma garrafa de vodka, e o avô de Demo abrindo a porta do quarto com ela nua, sem constrangimento significativo relatado.</p>
+<p><b>2.2 Assimetria de afeto.</b> A música composta por Gueba foi descrita por Kami como “o momento mais boiola” de sua vida; o lençol arrumado por Demo rendeu três tweets elogiosos. A discrepância é um dos elementos mais recuperados pelos investigadores.</p>
+<p><b>2.3 Evento Mariana.</b> Mariana, então com Demo, procurou Gueba para expressar desconforto. Ele admitiu a estranheza, defendeu a liberdade das pessoas e atribuiu parte do incômodo à insegurança. Demo e Mariana terminaram depois.</p>
+<p><b>2.4 Normalização do extraordinário.</b> Kami propôs abertura do relacionamento e troca de casais; Gueba recusou, afirmando preferir monogamia. Em encontro com psilocibina, o rapaz sugerido estava presente e Gueba viu Kami ficando com ele. Pouco antes da viagem a São Paulo (maio de 2025, show do System of a Down), Gueba pediu Kami em casamento; ela disse não conseguir projetar futuro com ele. Ainda assim, viajaram. Na viagem, Demo e Kami ficaram pela primeira vez, na presença de Gueba, que voltou profundamente desmoralizado.</p>
+<p><b>2.5 Evento de aniversário.</b> Demo organizou a festa de Gueba no Alamoana. Demo e Kami se beijaram e se chamaram de “amor” diante dos convidados; Gueba ganhou óculos escuros com a inscrição “GAME OVER”, e alguém perguntou “E o que sobra pro beta?”, produzindo silêncio geral. Gueba depois se afastou, superou e iniciou novo relacionamento. O indivíduo encerrou o episódio; o grupo não.</p>
+<p><b>2.6 O problema do Airbnb.</b> Duas configurações foram identificadas: <i>A</i> (os três no mesmo ambiente, Gueba como testemunha) e <i>B</i> (Demo e Kami em um quarto, Gueba isolado, possivelmente ouvindo Radiohead). Não há confirmação; ambas são possibilidades narrativas. O Airbnb representa simbolicamente alguém que não controlava os acontecimentos, mas continuava participando deles.</p></div></details>
+
+<details><summary>3. O Paradoxo de Gueba</summary><div>
+<p>Formulado por Renan Sobral, em analogia livre ao paradoxo de Epicuro. Em forma de proposições:</p>
+<ol><li>Se amava Kami a ponto de pedi-la em casamento, por que permaneceu sem reciprocidade equivalente?</li><li>Se reconhecia a estranheza da proximidade entre Kami e Demo, por que não rompeu?</li><li>Se sofria, por que frequentava ambientes de novos constrangimentos?</li><li>Se discordava da abertura do relacionamento, como permaneceu numa dinâmica tão distante de suas expectativas?</li></ol>
+<p>Reduzi-lo a ingênuo, passivo ou incapaz de perceber não explica a permanência, pois ele reconheceu aspectos problemáticos. Restam três conjeturas: o vínculo pesava mais que o desconforto; o custo de sair era maior que o aparente; ou a percepção estava sendo reorganizada pela dinâmica social. A terceira origina a hipótese mais desenvolvida.</p></div></details>
+
+<details><summary>4. Origem do debate e escolas interpretativas</summary><div>
+<p>Os primeiros registros remontam aos relatos de José Paulo após a festa de aniversário, que provocou constrangimento e afastamento do grupo. O debate se sistematizou no aniversário de Lucas, quando Saymon e Lucas, em madrugada com substâncias psicoativas, transformaram a conversa em congresso filosófico improvisado. Cogitou-se retratá-los em composição inspirada em Einstein e Oppenheimer.</p>
+<table class="w"><tr><th>Escola</th><th>Atribuição</th><th>Tese</th><th>Limitação</th></tr>
+<tr><td>Brutalizado</td><td>Fundadores</td><td>Perda de posição social e afetiva; Demo ocupa o centro (linguagem alfa-beta, satírica)</td><td>Não explica a permanência</td></tr>
+<tr><td>Domesticado</td><td>L. Pessoa</td><td>Permanência mantida por mecanismos psicossociais</td><td>Sem evidência de que todos ocorreram</td></tr>
+<tr><td>Sodomizado</td><td>R. Sobral</td><td>Satisfação não convencional (referência ao fetiche cuckold)</td><td>Sem evidência; recusa da abertura contradiz</td></tr>
+<tr><td>Egrégora</td><td>Metafísica</td><td>Gueba como entidade superior; humilhação como instrumento pedagógico</td><td>Não verificável</td></tr>
+<tr><td>Sugado</td><td>Estratégica</td><td>Sofrimento convertido em capital narrativo</td><td>Intenção não demonstrada</td></tr>
+<tr><td>Pobre Criatura</td><td>Espiritual</td><td>Expiação de pecado de vida anterior</td><td>Não científica</td></tr>
+<tr><td>Não Pessoa</td><td>Radical</td><td>Gueba como NPC, casca vazia</td><td>Limite explicativo do modelo</td></tr></table>
+<p class="fg">Tabela 1. Escolas interpretativas e seus limites.</p></div></details>
+
+<details><summary>5. Hipótese do Gueba Domesticado</summary><div>
+<p class="sub" style="font-style:italic">“Ninguém é tão covarde que o amor não possa inspirá-lo ao heroísmo.” Fedro, no Banquete de Platão (179a).</p>
+<h4>5.1 Premissa</h4>
+<p>Gueba não precisaria ser incapaz de perceber a situação para permanecer nela; bastaria que os mecanismos que o mantinham ali superassem sua disposição de abandoná-la. A domesticação não pressupõe ignorância, mas reorganização dos critérios de interpretação, tolerância e resposta. O termo é metáfora: não implica treinamento ou controle literal.</p>
+<h4>5.2 Condicionamento operante (Skinner)</h4>
+<p>Comportamentos seguidos de consequências positivas tendem a se repetir. Gueba pode ter permanecido não só por Kami, mas pelas recompensas sociais e afetivas de pertencer: grupo, amizade com Demo, convivência. Sair significaria perder também uma parcela da vida social. O reforço não precisa ser constante para sustentar o investimento.</p>
+<h4>5.3 Reforço intermitente e esperança de reversão</h4>
+<p>Recompensas irregulares e imprevisíveis geram comportamentos persistentes. A alternância entre proximidade, afeto, conflito e frustração poderia manter relevante a possibilidade de que a relação voltasse a ser como antes. A pergunta se desloca: <i>o que ainda havia ali que fazia valer a pena?</i> A domesticação, nesse estágio, não elimina o desejo de sair; mantém uma expectativa que adia a saída.</p>
+<h4>5.4 Dissonância cognitiva (Festinger)</h4>
+<p>Crenças em conflito (amar Kami e querer futuro com ela; perceber problemas; preferir monogamia; conviver com quem protagonizava o incompatível) geram desconforto e pressionam a reinterpretar: o inaceitável vira tolerável, inevitável ou “liberdade individual”. Isso não é mentir para si; é processo humano comum.</p>
+<h4>5.5 Normalização progressiva</h4>
+<p>Visitas, roupas emprestadas, noites no mesmo ambiente, o episódio do avô, a assimetria de gestos, a proposta de abertura e, por fim, o envolvimento entre Kami e Demo vieram em camadas. A adaptação gradual torna a configuração final menos abrupta do que seria se tudo ocorresse de uma vez. Familiaridade não é aceitação consciente nem ausência de sofrimento.</p>
+<h4>5.6 Desamparo aprendido (Seligman)</h4>
+<p>Exposição a experiências aversivas percebidas como incontroláveis reduz tentativas de modificá-las, mesmo havendo alternativas. Se o desconforto de Gueba não alterava a dinâmica, ele poderia reduzir tentativas de impor limites. Não se confunde com fraqueza moral, e não há evidência de que tenha ocorrido. Diferença em relação ao reforço intermitente: aqui a permanência decorre da <i>queda</i> da expectativa de mudança, não da esperança de recompensa. Os dois podem coexistir.</p>
+<h4>5.7 Pertencimento, dependência social e medo de exclusão</h4>
+<p>Demo e Kami eram centrais na convivência de Gueba, e Demo era também seu melhor amigo: a situação tinha dimensão dupla, afetiva e social. Concorrem a necessidade de pertencimento, a influência normativa e o medo de exclusão. A escolha percebida talvez não fosse permanecer com Kami ou terminar, mas manter uma estrutura de pertencimento ou ficar isolado dela. A domesticação torna-se fenômeno relacional.</p>
+<h4>5.8 Invalidação e reconstrução dos limites</h4>
+<p>Ser repetidamente tratado como exagerado ou inseguro pode levar alguém a desconfiar do próprio juízo, sem intenção manipuladora de ninguém. Na conversa com Mariana, Gueba já tinha interpretação elaborada que reduzia o desconforto à insegurança, sugerindo possível <i>autoinvalidação</i>. A distinção relevante é entre respeitar a liberdade do outro e abandonar os próprios limites: pode-se reconhecer a primeira e ainda decidir que a dinâmica não serve.</p>
+<h4>5.9 A jaula como ambiente de controle</h4>
+<p>A jaula representa o ambiente psicológico e social em que o indivíduo permanece apesar de poder, em tese, sair. Distinguem-se <b>restrição externa</b> (forças fora do controle) e <b>restrição internalizada</b> (custos psicológicos, afetivos e sociais percebidos como altos demais). A hipótese trabalha com a segunda: a jaula pode estar destrancada, a chave na mão, a porta à vista, e ainda assim o indivíduo permanece. A domesticação é o processo em que o ambiente deixa de precisar impor barreira externa.</p>
+<h4>5.10 Sugestibilidade (a “hipnose” da Dra. Laís)</h4>
+<p>Extensão satírica; <b>não há evidência de hipnose real</b> ou intervenção deliberada. Em ambientes onde certas explicações são repetidas e valorizadas, o indivíduo as incorpora: desconforto vira insegurança, saída vira exagero, tolerância vira maturidade, ausência de reação vira tranquilidade. Pouco a pouco, a jaula deixa de parecer jaula.</p>
+<h4>5.11 Modelo integrado</h4>
+<table class="w"><tr><th>Mecanismo</th><th>Função hipotética</th></tr>
+<tr><td>Reforço intermitente</td><td>Manter a expectativa de experiências positivas</td></tr>
+<tr><td>Dissonância cognitiva</td><td>Reduzir o conflito entre afeto, crenças e acontecimentos</td></tr>
+<tr><td>Normalização progressiva</td><td>Tornar situações extraordinárias mais familiares</td></tr>
+<tr><td>Desamparo aprendido</td><td>Reduzir a expectativa de que reagir altera o ambiente</td></tr>
+<tr><td>Necessidade de pertencimento</td><td>Aumentar o custo social percebido da ruptura</td></tr>
+<tr><td>Invalidação</td><td>Enfraquecer a confiança nos próprios limites</td></tr>
+<tr><td>Sugestibilidade</td><td>Favorecer a incorporação de interpretações externas</td></tr></table>
+<p class="fg">Tabela 2. Modelo de sete componentes. Não precisam ocorrer simultaneamente.</p>
+<p>A teoria opera em cinco níveis: <b>comportamental</b> (consequências mantêm respostas), <b>cognitivo</b> (interpretação de contradições), <b>emocional</b> (afeto, esperança, frustração), <b>social</b> (pertencimento e medo de exclusão) e <b>simbólico</b> (a jaula como condição de permanência). Pavlov fornece a associação entre estímulos e respostas; Skinner, as consequências; Festinger, o desconforto das crenças contraditórias; Seligman, a perda da expectativa de controle. O modelo explica por que o conselho “saia da situação” é insuficiente: para o observador, a porta está aberta; para quem está dentro, sair custa uma relação, uma amizade, um grupo e uma identidade social.</p>
+<h4>5.12 Conclusão da hipótese</h4>
+<p>A formulação mais interessante: a permanência em situação desconfortável pode ser sustentada por mecanismos psicossociais que tornam a saída progressivamente mais difícil, mesmo quando continua possível. Ironia central: Gueba poderia estar preso não por desconhecer a porta, mas porque o lado de fora exigia abandonar o que ainda tinha valor. Amor, amizade, pertencimento e esperança seriam ao mesmo tempo o que o mantinha e o que dificultava a saída. A domesticação só estaria completa quando ele organizasse sua rotina em função da jaula, defendesse sua permanência e encontrasse conforto onde antes queria sair: a jaula já não precisaria de cadeado, apenas de um morador. No último estágio, a investigação deixa de perguntar por que ele não saiu e passa a perguntar o que ainda faltaria para ele <b>entrar pelado na jaula</b>.</p></div></details>
+
+<details><summary>6. Outras hipóteses (descrição ampliada)</summary><div>
+<p><b>Brutalizado.</b> Demo teria ocupado o lugar de Gueba, deslocando-o de melhor amigo e parceiro para posição secundária. Brutalização não é violência física, mas redução simbólica de posição, influência e capacidade de definir limites. Evidências citadas: o aniversário, os óculos GAME OVER, a pergunta sobre o beta. Mérito: reconhece a dimensão social da humilhação.</p>
+<p><b>Sodomizado.</b> Considera que o comportamento pode não indicar sofrimento, mas satisfação afetiva ou sexual não convencional. Faltam evidências, e a recusa explícita da abertura do relacionamento não pode ser ignorada. Permanece como possibilidade satírica; seu mérito é questionar se observadores leem sofrimento onde há outro significado subjetivo.</p>
+<p><b>Egrégora.</b> Gueba seria entidade de compreensão superior que permitiu os eventos como lição, em aproximação simbólica com o desapego de tradições orientais. Não foi derrotado: estava acima da necessidade de vencer. Não verificável empiricamente.</p>
+<p><b>Sugado.</b> Gueba entendeu tudo desde o início e participou conscientemente para depois compartilhar a história, convertendo sofrimento em capital narrativo e gerando uma mitologia própria. <i>E se ele não foi sugado, mas sugou da situação todo o conteúdo possível?</i></p>
+<p><b>Pobre Criatura.</b> Os eventos seriam expiação de pecado de existência anterior, com intensidade desproporcional a uma explicação cotidiana. A rejeição, a viagem, a proximidade e a festa seriam etapas de purificação.</p>
+<p><b>Não Pessoa.</b> Gueba como casca vazia, NPC, sem a reação esperada. Sem fundamento científico; representa o limite explicativo das demais: quando todas falham, talvez o objeto de estudo não obedeça às mesmas regras.</p></div></details>
+
+<details><summary>7. A Missão Gueba Livre</summary><div>
+<p>Do debate surgiu uma finalidade prática, com dois objetivos: <b>(1) levar a gnose até Rian</b>, isto é, o conhecimento necessário para compreender a natureza da jaula; e <b>(2) descobrir o peso de todas as verdades</b>, reconhecendo que cada hipótese tem consequências próprias e nenhuma deve ser aceita sem questionamento. A missão também busca libertar os investigadores de suas limitações interpretativas, pois pode ser que todos estejam errados: Gueba, Demo, Kami e, principalmente, quem passou madrugadas tentando entender uma jaula.</p></div></details>
+
+<details><summary>8. Considerações finais</summary><div>
+<p>O caso excede a descrição de um relacionamento malsucedido. A Domesticado permanece como explicação de maior alcance teórico: reforço intermitente mantém a esperança; dissonância reorganiza a interpretação; normalização reduz a estranheza; desamparo enfraquece a expectativa de mudança; pertencimento eleva o custo da ruptura; invalidação compromete a confiança nos limites; sugestibilidade favorece a incorporação de interpretações externas.</p>
+<p>Se Gueba superou os eventos, afastou-se e iniciou novo relacionamento, talvez a jaula nunca tenha sido definitiva, e a domesticação tenha sido uma fase. Ou, como sugere a Egrégora, tudo ocorreu como devia. A investigação não tem conclusão definitiva. <b>Gueba estava preso na jaula, ou a jaula estava esperando por Gueba?</b></p>
+<p><i>Epílogo.</i> O homem saiu da história; a história não saiu dos homens. A liberdade não é apenas possuir a chave, mas reconhecer quando chegou o momento de usá-la. E se todas as teorias estiverem erradas, talvez a verdadeira missão fosse descobrir até onde ele iria por vontade própria. <b>E em entrar pelado na jaula.</b></p></div></details>
+
+<details><summary>Referências</summary><div>
+<ol class="rf"><li>Festinger, L. (1957). <i>A Theory of Cognitive Dissonance</i>. Stanford University Press.</li><li>Pavlov, I. P. (1927). <i>Conditioned Reflexes</i>. Oxford University Press.</li><li>Platão. <i>O Banquete</i>, 179a (fala de Fedro).</li><li>Seligman, M. E. P. (1975). <i>Helplessness: On Depression, Development, and Death</i>. W. H. Freeman.</li><li>Skinner, B. F. (1938). <i>The Behavior of Organisms</i>. Appleton-Century.</li><li>Testemunhos orais, madrugada do aniversário de Lucas. Confiabilidade variável.</li></ol>
+<p class="sub">Documento em atualização. Novas evidências, testemunhos e manifestações espontâneas dos envolvidos poderão ser incorporados às futuras revisões.</p></div></details>
+</section>
 
 <aside class="infobox">
  <h4>Enigma de Gueba</h4>
@@ -229,6 +333,8 @@ $$('[data-o]',b).forEach(x=>x.onclick=()=>{qa.push(+x.dataset.o);qz()})}qz();
 const HS=[['30 nov 2026','Lucas Pessoa','Adiciona seção sobre a jaula. “agora vai”'],['29 nov 2026','Saymon','Reverte edição do Renan. “isso aqui é ciência”'],['28 nov 2026','Renan Sobral','Cria Hipótese do Gueba Sodomizado'],['27 nov 2026','José Paulo','Corrige relato da festa (era pior)'],['26 nov 2026','Mariana','Adiciona fonte: “eu avisei”']];
 $('#hist').innerHTML=HS.map(h=>`<li>${h[0]} · <a href="#">${h[1]}</a> <span class="m">(${h[2]})</span></li>`).join('');
 $('#talk').innerHTML=`<li><b>Saymon:</b> a seção do Airbnb precisa de fonte.<ul class="r"><li><b>Lucas:</b> a fonte é a nossa imaginação.</li><li><b>Renan:</b> imaginação não é fonte confiável. Ainda assim, apoio.</li></ul></li><li><b>José Paulo:</b> proponho fundir Egrégora e Pobre Criatura.<ul class="r"><li><b>Saymon:</b> discordo. Egrégora é superior.</li></ul></li><li><b>Anônimo:</b> o Gueba sabe que existe essa página?<ul class="r"><li><b>Lucas:</b> a história saiu dos homens, mas ele saiu da história. Nunca saberemos.</li></ul></li>`;
+const pd=()=>$$('#tecnico details');$('#pall').onclick=()=>pd().forEach(d=>d.open=true);$('#pnone').onclick=()=>pd().forEach(d=>d.open=false);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#tecnico"]');if(a)$('#tecnico details').open=true});
 // busca
 $('#q').oninput=e=>{const v=e.target.value.toLowerCase().trim();if(!v)return;const hs=$$('h2,h3,summary,.tabs button').find(x=>x.textContent.toLowerCase().includes(v));if(hs){hs.scrollIntoView({behavior:'smooth',block:'center'})}};
 $('#q').onkeydown=e=>{if(e.key==='Enter'&&!$$('h2,h3,summary,.tabs button').some(x=>x.textContent.toLowerCase().includes(e.target.value.toLowerCase())))toast('Não há resultados. Você quis dizer “jaula”?')};
