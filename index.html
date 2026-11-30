@@ -3,6 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Wikigueba: um dossiê humorístico em formato de enciclopédia.">
+<meta property="og:title" content="Wikigueba · O Enigma da Jaula">
+<meta property="og:description" content="Um dossiê humorístico, científico e levemente preocupante.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0645ad">
 <title>Enigma de Gueba – Wikigueba, a enciclopédia da jaula</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📜</text></svg>">
 <style>
@@ -65,6 +71,11 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 .paper details>div{padding:0 24px 14px;text-align:justify;line-height:1.75;max-width:78ch;margin:0 auto}
 .paper h4{margin:12px 0 4px;font-size:15px}.paper table.w{font-size:13px}.paper .fg{font-size:12.5px;color:var(--mut);text-align:left;margin:4px 0 10px}
 .paper ol.rf{font-size:13px;padding-left:20px}
+html{scroll-padding-top:72px}.gl{border-bottom:1px dotted var(--lk);cursor:help}
+dl.g dt{font-weight:700;margin-top:8px}dl.g dd{margin:0 0 0 14px;color:var(--mut)}
+.shake{animation:sh .4s 3}@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+body.mono{filter:grayscale(1)}
+@media print{header,nav.side,.tb,.btn,#toast,.noprint{display:none!important}.wrap{display:block}main{border:0}body.op main>*:not(#tecnico){display:none!important}}
 @media(max-width:860px){nav.side{display:none}main{padding:14px}.infobox{float:none;width:100%;margin:0 0 14px}}
 @media(prefers-reduced-motion:no-preference){.panel,.tl .d.on{animation:f .25s}@keyframes f{from{opacity:0}to{opacity:1}}}
 </style>
@@ -75,12 +86,14 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
  <input id="q" type="search" placeholder="Pesquisar na Wikigueba…" aria-label="Pesquisar">
  <button id="rnd" title="Ir para uma hipótese aleatória">🎲 Hipótese aleatória</button>
  <button id="th" aria-label="Alternar tema">🌓</button>
+ <button id="an" title="Alternar nomes anônimos/reais">🕶️ Nomes: anônimos</button>
+ <button id="pr" title="Imprimir só o paper">🖨️ Paper</button>
 </header>
 <div class="wrap">
 <nav class="side" aria-label="Navegação">
- <b>Navegação</b><a href="#top">Página principal</a><a href="#tecnico">Versão técnica</a><a href="#cronologia">Cronologia</a><a href="#hipoteses">Hipóteses</a><a href="#domesticado">Domesticação</a><a href="#missao">Missão</a>
+ <b>Navegação</b><a href="#top">Página principal</a><a href="#tecnico">Versão técnica</a><a href="#cronologia">Cronologia</a><a href="#mapa">Mapa relacional</a><a href="#hipoteses">Hipóteses</a><a href="#domesticado">Domesticação</a><a href="#missao">Missão</a><a href="#contraditorio">Contraditório</a><a href="#glossario">Glossário</a>
  <b>Ferramentas</b><a href="#quiz">Teste: qual hipótese é você?</a><a href="#historico">Histórico de edições</a><a href="#discussao">Discussão</a>
- <b>Placar de leitura</b><div id="score" style="font-size:12px;color:var(--mut)">0 de 7 hipóteses visitadas</div>
+ <b>Placar de leitura</b><div id="score" style="font-size:12px;color:var(--mut)">0 de 8 hipóteses visitadas</div>
 </nav>
 <main id="top">
 <div class="msg"><b>Aviso:</b> este artigo tem caráter humorístico e especulativo. Os conceitos psicológicos são reais, mas sua aplicação ao caso é uma construção interpretativa, não um diagnóstico clínico de ninguém.</div>
@@ -92,7 +105,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 <div class="ph"><div class="k">Versão técnica · Working paper n.º 1 · Departamento de Estudos Madrugais</div>
 <h2 class="pt">O Enigma de Gueba: uma investigação sociocomportamental sobre os limites da submissão, a natureza do afeto e a possibilidade de uma jaula voluntária</h2>
 <p class="au">Pessoa, L.¹; Sobral, R.¹; Saymon¹; José Paulo² (relatos de campo)<br><span style="font-size:12px">¹ Congresso filosófico improvisado, aniversário de Lucas. ² Testemunha ocular da festa “GAME OVER”.</span></p></div>
-<div class="ab"><b>Resumo.</b> Investiga-se como um indivíduo pode demonstrar afeto, reconhecer situações potencialmente humilhantes, manifestar desconforto e, ainda assim, permanecer voluntariamente no ambiente que as produz. A partir de um triângulo social formado por Gabriel (“Gueba”), Kamilly (“Kami”) e Demóstenes (“Demo”), organizam-se os fatos, o Paradoxo de Gueba e sete escolas interpretativas. Aprofunda-se a <i>Hipótese do Gueba Domesticado</i>, que descreve a permanência como produto da convergência de sete mecanismos comportamentais, cognitivos e sociais. Conclui-se que o caso permanece aberto.</div>
+<div class="ab"><b>Resumo.</b> Investiga-se como um indivíduo pode demonstrar afeto, reconhecer situações potencialmente humilhantes, manifestar desconforto e, ainda assim, permanecer voluntariamente no ambiente que as produz. A partir de um triângulo social formado por Gabriel (“Gueba”), Kamilly (“Kami”) e Demóstenes (“Demo”), organizam-se os fatos, o Paradoxo de Gueba e oito escolas interpretativas. Aprofunda-se a <i>Hipótese do Gueba Domesticado</i>, que descreve a permanência como produto da convergência de sete mecanismos comportamentais, cognitivos e sociais. Conclui-se que o caso permanece aberto.</div>
 <p class="kw"><b>Palavras-chave:</b> domesticação; jaula voluntária; dissonância cognitiva; reforço intermitente; desamparo aprendido; pertencimento; Alamoana.</p>
 <div class="msg" style="margin:0 24px 10px;font-family:'Segoe UI',sans-serif;font-size:13px"><b>Nota de escopo.</b> Trabalho humorístico e especulativo. Os conceitos psicológicos são referências teóricas reais; sua aplicação ao caso é uma construção interpretativa, não um diagnóstico clínico de qualquer pessoa envolvida. Não há evidência de que todos os mecanismos descritos tenham ocorrido.</div>
 <div class="tb"><button class="btn" id="pall">Expandir todas as seções</button><button class="btn" id="pnone">Recolher</button></div>
@@ -123,7 +136,8 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 <tr><td>Egrégora</td><td>Metafísica</td><td>Gueba como entidade superior; humilhação como instrumento pedagógico</td><td>Não verificável</td></tr>
 <tr><td>Sugado</td><td>Estratégica</td><td>Sofrimento convertido em capital narrativo</td><td>Intenção não demonstrada</td></tr>
 <tr><td>Pobre Criatura</td><td>Espiritual</td><td>Expiação de pecado de vida anterior</td><td>Não científica</td></tr>
-<tr><td>Não Pessoa</td><td>Radical</td><td>Gueba como NPC, casca vazia</td><td>Limite explicativo do modelo</td></tr></table>
+<tr><td>Não Pessoa</td><td>Radical</td><td>Gueba como NPC, casca vazia</td><td>Limite explicativo do modelo</td></tr>
+<tr><td>Grupo Obcecado</td><td>Autocrítica</td><td>O objeto de estudo seguiu em frente; os pesquisadores não</td><td>Os autores são parte interessada</td></tr></table>
 <p class="fg">Tabela 1. Escolas interpretativas e seus limites.</p></div></details>
 
 <details><summary>5. Hipótese do Gueba Domesticado</summary><div>
@@ -168,7 +182,8 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 <p><b>Egrégora.</b> Gueba seria entidade de compreensão superior que permitiu os eventos como lição, em aproximação simbólica com o desapego de tradições orientais. Não foi derrotado: estava acima da necessidade de vencer. Não verificável empiricamente.</p>
 <p><b>Sugado.</b> Gueba entendeu tudo desde o início e participou conscientemente para depois compartilhar a história, convertendo sofrimento em capital narrativo e gerando uma mitologia própria. <i>E se ele não foi sugado, mas sugou da situação todo o conteúdo possível?</i></p>
 <p><b>Pobre Criatura.</b> Os eventos seriam expiação de pecado de existência anterior, com intensidade desproporcional a uma explicação cotidiana. A rejeição, a viagem, a proximidade e a festa seriam etapas de purificação.</p>
-<p><b>Não Pessoa.</b> Gueba como casca vazia, NPC, sem a reação esperada. Sem fundamento científico; representa o limite explicativo das demais: quando todas falham, talvez o objeto de estudo não obedeça às mesmas regras.</p></div></details>
+<p><b>Não Pessoa.</b> Gueba como casca vazia, NPC, sem a reação esperada. Sem fundamento científico; representa o limite explicativo das demais: quando todas falham, talvez o objeto de estudo não obedeça às mesmas regras.</p>
+<p><b>Grupo Obcecado.</b> Gueba superou e seguiu; o grupo, não. O enigma verdadeiro seria por que adultos passam madrugadas analisando a jaula alheia. Os pesquisadores seriam os verdadeiros domesticados: presos ao caso, sem cadeado, só com um morador. Funciona como autocrítica metodológica.</p></div></details>
 
 <details><summary>7. A Missão Gueba Livre</summary><div>
 <p>Do debate surgiu uma finalidade prática, com dois objetivos: <b>(1) levar a gnose até Rian</b>, isto é, o conhecimento necessário para compreender a natureza da jaula; e <b>(2) descobrir o peso de todas as verdades</b>, reconhecendo que cada hipótese tem consequências próprias e nenhuma deve ser aceita sem questionamento. A missão também busca libertar os investigadores de suas limitações interpretativas, pois pode ser que todos estejam errados: Gueba, Demo, Kami e, principalmente, quem passou madrugadas tentando entender uma jaula.</p></div></details>
@@ -178,6 +193,12 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 <p>Se Gueba superou os eventos, afastou-se e iniciou novo relacionamento, talvez a jaula nunca tenha sido definitiva, e a domesticação tenha sido uma fase. Ou, como sugere a Egrégora, tudo ocorreu como devia. A investigação não tem conclusão definitiva. <b>Gueba estava preso na jaula, ou a jaula estava esperando por Gueba?</b></p>
 <p><i>Epílogo.</i> O homem saiu da história; a história não saiu dos homens. A liberdade não é apenas possuir a chave, mas reconhecer quando chegou o momento de usá-la. E se todas as teorias estiverem erradas, talvez a verdadeira missão fosse descobrir até onde ele iria por vontade própria. <b>E em entrar pelado na jaula.</b></p></div></details>
 
+<details><summary>9. Revisão por pares</summary><div>
+<p><b>Revisor 1:</b> Os autores não controlaram a variável Alamoana.</p>
+<p><b>Revisor 2:</b> Amostra de n=1. Ainda assim, publicável.</p>
+<p><b>Revisor 3:</b> A passagem sobre cogumelos carece de grupo controle. Recomendo rejeição e uma rodada de cerveja.</p>
+<p><b>Resposta dos autores:</b> Agradecemos as contribuições. Aceitamos parcialmente, sobretudo a cerveja.</p>
+<p><button class="btn" id="dec">Ver decisão do editor</button> <b id="decv"></b></p></div></details>
 <details><summary>Referências</summary><div>
 <ol class="rf"><li>Festinger, L. (1957). <i>A Theory of Cognitive Dissonance</i>. Stanford University Press.</li><li>Pavlov, I. P. (1927). <i>Conditioned Reflexes</i>. Oxford University Press.</li><li>Platão. <i>O Banquete</i>, 179a (fala de Fedro).</li><li>Seligman, M. E. P. (1975). <i>Helplessness: On Depression, Development, and Death</i>. W. H. Freeman.</li><li>Skinner, B. F. (1938). <i>The Behavior of Organisms</i>. Appleton-Century.</li><li>Testemunhos orais, madrugada do aniversário de Lucas. Confiabilidade variável.</li></ol>
 <p class="sub">Documento em atualização. Novas evidências, testemunhos e manifestações espontâneas dos envolvidos poderão ser incorporados às futuras revisões.</p></div></details>
@@ -192,7 +213,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
   <tr><th>Envolvidos</th><td>Kamilly (“Kami”), Demóstenes (“Demo”)</td></tr>
   <tr><th>Origem</th><td>Tinder, 2025</td></tr>
   <tr><th>Local</th><td>Condomínio Alamoana; Airbnb em São Paulo</td></tr>
-  <tr><th>Escolas</th><td>7 hipóteses</td></tr>
+  <tr><th>Escolas</th><td>8 hipóteses</td></tr>
   <tr><th>Missão</th><td>Gueba Livre</td></tr>
   <tr><th>Status</th><td id="st">Em aberto <button class="btn" id="stb" style="padding:0 6px;font-size:11px">alternar</button></td></tr>
  </table>
@@ -201,8 +222,9 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 <p>O <b>Enigma de Gueba</b> é o problema sociocomportamental decorrente da aparente contradição entre o afeto de Gabriel (“Gueba”) por Kamilly (“Kami”), situações potencialmente constrangedoras envolvendo Demóstenes (“Demo”) e a permanência de Gueba no ambiente que as produzia<sup class="f" data-t="Formulação do Prólogo do dossiê. A pergunta nunca deveria ter sido feita.">[1]</sup>.</p>
 <p>Alguns enigmas são resolvidos pela ciência, outros pela filosofia e poucos são condenados a ser debatidos por indivíduos embriagados durante madrugadas intermináveis. Este pertence à terceira categoria<sup class="cn" data-t="Fonte: madrugada do aniversário do Lucas. Confiabilidade: variável.">[carece de fontes]</sup>.</p>
 
+<p>O dossiê gira em torno da <span class="gl" data-t="Ambiente psicológico e social em que alguém permanece apesar de poder sair. Pode estar destrancada.">jaula</span>, da <span class="gl" data-t="Conhecimento necessário para compreender a jaula. Destinatário oficial: Rian.">gnose</span>, do <span class="gl" data-t="Na linguagem satírica da dinâmica alfa-beta, quem ficou com a posição secundária.">beta</span> e do <span class="gl" data-t="Condomínio onde ficam o apartamento de Demo e a festa GAME OVER.">Alamoana</span>. Passe o mouse (ou toque) nos termos tracejados.</p>
 <div class="toc"><b>Conteúdo</b><ol>
-<li><a href="#cronologia">Cronologia</a></li><li><a href="#airbnb">O problema do Airbnb</a></li><li><a href="#paradoxo">O Paradoxo de Gueba</a></li><li><a href="#hipoteses">Principais hipóteses</a></li><li><a href="#domesticado">Hipótese do Gueba Domesticado em detalhe</a></li><li><a href="#missao">A Missão Gueba Livre</a></li><li><a href="#quiz">Teste interativo</a></li><li><a href="#fim">Considerações finais</a></li></ol></div>
+<li><a href="#cronologia">Cronologia</a></li><li><a href="#airbnb">O problema do Airbnb</a></li><li><a href="#mapa">Mapa relacional</a></li><li><a href="#paradoxo">O Paradoxo de Gueba</a></li><li><a href="#hipoteses">Principais hipóteses</a></li><li><a href="#domesticado">Hipótese do Gueba Domesticado em detalhe</a></li><li><a href="#missao">A Missão Gueba Livre</a></li><li><a href="#quiz">Teste interativo</a></li><li><a href="#fim">Considerações finais</a></li><li><a href="#contraditorio">Contraditório</a></li><li><a href="#glossario">Glossário</a></li></ol></div>
 
 <h2 id="cronologia">Cronologia</h2>
 <p>Clique em cada marco para expandir. <span class="sub">(Registro em ordem aproximada dos fatos.)</span></p>
@@ -214,6 +236,10 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-a="A">Hipótese A: mesmo quarto</button><button role="tab" aria-selected="false" data-a="B">Hipótese B: quartos separados</button></div>
 <div class="panel" id="air"></div>
 
+<h2 id="mapa">Mapa relacional</h2>
+<p>As relações mudam de rótulo conforme a hipótese. Escolha uma e clique nos personagens.</p>
+<p><label>Hipótese: <select id="mapsel" style="padding:4px;background:var(--bg);color:var(--tx);border:1px solid var(--ln)"></select></label></p>
+<div id="map"></div>
 <h2 id="paradoxo">O Paradoxo de Gueba</h2>
 <p>Formulado por Renan Sobral, inspirado livremente no paradoxo de Epicuro. Se Gueba amava Kami a ponto de pedi-la em casamento, por que permaneceu numa situação sem reciprocidade equivalente? Se reconhecia a estranheza, por que não rompeu? Se sofria, por que voltava aos mesmos ambientes? Se recusou a abertura do relacionamento, como permaneceu numa dinâmica tão distante de suas expectativas?</p>
 <div class="quote">Talvez Gueba compreendesse os acontecimentos, mas atribuísse a eles um significado diferente daquele dos observadores externos.</div>
@@ -233,6 +259,7 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 <input class="meter" id="meter" type="range" min="0" max="100" value="0" disabled aria-label="Nível de domesticação">
 <div class="cage" id="cage">🔓</div>
 <p class="sub" id="cagetxt">Porta aberta. Nenhum morador detectado.</p>
+<button class="btn" id="nude">🚪 Entrar pelado na jaula</button>
 <div class="msg ok">A domesticação seria completa quando a jaula já não precisasse de cadeado, apenas de um morador. A investigação passa então a perguntar o que ainda faltaria para ele entrar pelado na jaula.</div>
 
 <h2 id="missao">A Missão Gueba Livre</h2>
@@ -248,6 +275,18 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 <div class="quote">Gueba estava preso na jaula, ou a jaula estava esperando por Gueba?</div>
 <p><b>Epílogo:</b> o homem saiu da história; a história não saiu dos homens. A liberdade não é apenas possuir a chave, mas reconhecer quando chegou o momento de usá-la. E, caso todas as teorias estejam erradas, talvez a verdadeira missão fosse descobrir até onde ele iria por vontade própria. <b>E em entrar pelado na jaula.</b></p>
 
+<h2 id="contraditorio">Contraditório (direito de resposta)</h2>
+<div class="msg"><b>Gueba não foi consultado.</b> Esta seção permanece aberta a manifestações espontâneas do objeto de estudo e dos demais envolvidos.</div>
+<textarea id="rsp" rows="3" style="width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--ln);padding:8px" placeholder="Espaço reservado para a versão do objeto de estudo…"></textarea>
+<p><button class="btn" id="rbtn">Registrar resposta</button></p>
+<h2 id="glossario">Glossário</h2>
+<dl class="g"><dt>Jaula</dt><dd>Ambiente psicológico e social de permanência; restrição internalizada. Pode estar destrancada.</dd>
+<dt>Gnose</dt><dd>Conhecimento necessário para compreender a jaula. Destinatário oficial: Rian.</dd>
+<dt>Beta</dt><dd>Termo satírico da dinâmica alfa-beta. Ver “E o que sobra pro beta?”.</dd>
+<dt>Capital narrativo</dt><dd>Sofrimento convertido em história para o grupo (Hipótese do Sugado).</dd>
+<dt>Egrégora</dt><dd>Entidade superior que encena lições. Ver Hipótese da Egrégora.</dd>
+<dt>Domesticação</dt><dd>Metáfora para a resposta ao ambiente moldada por experiências repetidas; não é controle literal.</dd>
+<dt>Madrugada</dt><dd>Unidade de medida do esforço investigativo. Substâncias psicoativas variam.</dd></dl>
 <h2 id="historico">Histórico de edições</h2>
 <ul class="hist" id="hist"></ul>
 <h2 id="discussao">Discussão</h2>
@@ -259,18 +298,24 @@ footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mu
 
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const toast=m=>{const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._);t._=setTimeout(()=>t.style.display='none',2200)};
+const AL=[['Wikigueba','Wikijaula'],['Lucas Pessoa','L. P.'],['Renan Sobral','R. S.'],['José Paulo','J. P.'],['Dra. Laís','Dra. L.'],['Demóstenes','D.'],['Kamilly','K.'],['Gabriel','G.'],['Mariana','M.'],['Saymon','S.'],['Gueba','G.'],['Kami','K.'],['Demo','D.'],['Rian','R.'],['Lucas','L.']];
+const MP=Object.fromEntries(AL),RX=new RegExp('(?<![\\p{L}])('+AL.map(a=>a[0].replace('.','\\.')).join('|')+')(?![\\p{L}])','gu');
+let anon=true;try{anon=localStorage.getItem('an')!=='0'}catch(e){}
+function swap(t){return anon?t.replace(RX,m=>MP[m]):t}
+const TT='Enigma de Gueba – Wikigueba, a enciclopédia da jaula';
+function apply(){document.title=swap(TT);const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.parentNode.nodeName)?2:1});let n;while(n=w.nextNode()){if(n.__o===undefined)n.__o=n.nodeValue;const v=swap(n.__o);if(v!==n.nodeValue)n.nodeValue=v}const bt=anon?'🕶️ Nomes: anônimos':'👤 Nomes: reais';if($('#an').textContent!==bt)$('#an').textContent=bt}
+const toast=m=>{const t=$('#toast');t.textContent=swap(m);t.style.display='block';clearTimeout(t._);t._=setTimeout(()=>t.style.display='none',2200)};
 // tema
 const root=document.documentElement;try{const s=localStorage.getItem('th');if(s)root.dataset.theme=s}catch(e){}
 $('#th').onclick=()=>{const d=root.dataset.theme==='dark'||(!root.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);root.dataset.theme=d?'light':'dark';try{localStorage.setItem('th',root.dataset.theme)}catch(e){}};
 // tooltips
-const tip=$('#tip');document.addEventListener('mouseover',e=>{const t=e.target.closest('[data-t]');if(!t)return;tip.textContent=t.dataset.t;tip.style.display='block'});
+const tip=$('#tip');document.addEventListener('mouseover',e=>{const t=e.target.closest('[data-t]');if(!t)return;tip.textContent=swap(t.dataset.t);tip.style.display='block'});
 document.addEventListener('mousemove',e=>{tip.style.left=Math.min(e.clientX+14,innerWidth-300)+'px';tip.style.top=e.clientY+16+'px'});
 document.addEventListener('mouseout',e=>{if(e.target.closest('[data-t]'))tip.style.display='none'});
-document.addEventListener('click',e=>{const t=e.target.closest('.cn');if(t)toast('Citação solicitada. O Lucas disse que viu em algum lugar.');const g=e.target.closest('[data-go]');if(g){e.preventDefault();document.getElementById(g.dataset.go).scrollIntoView({behavior:'smooth'})}});
+document.addEventListener('click',e=>{const t=e.target.closest('.cn');if(t)toast('Citação solicitada. O Lucas disse que viu em algum lugar.');const g2=e.target.closest('.gl,sup.f');if(g2)toast(g2.dataset.t);const g=e.target.closest('[data-go]');if(g){e.preventDefault();document.getElementById(g.dataset.go).scrollIntoView({behavior:'smooth'})}});
 // status
 const sts=['Em aberto','Resolvido (mas ninguém aceita)','Disputado','Gueba já saiu, o grupo não'];let si=0;
-$('#stb').onclick=()=>{si=(si+1)%sts.length;$('#st').firstChild.textContent=sts[si]+' '};
+$('#stb').onclick=()=>{si=(si+1)%sts.length;const sn=$('#st').firstChild;sn.nodeValue=sts[si]+' ';sn.__o=sn.nodeValue};
 // cronologia
 const TL=[
 ['Match no Tinder','Demo conhece Kami e os dois ficam próximos. Depois ele a apresenta ao melhor amigo, Gabriel. O namoro Gueba–Kami é assumido cerca de duas semanas depois.'],
@@ -296,14 +341,15 @@ const H=[
 ['Egrégora','🧘','Tradição metafísica do grupo',['Gueba seria entidade de compreensão superior; tudo teria sido encenação pedagógica. Rejeição como instrumento, desapego como lição. Ele não foi derrotado, apenas estava acima da necessidade de vencer. Não verificável.'],2,4],
 ['Sugado','🧛','Escola estratégica',['Gueba teria compreendido tudo e participado conscientemente, convertendo sofrimento em capital narrativo. O verdadeiro beneficiário seria ele. E se Gueba não foi sugado, mas sugou da situação todo o conteúdo possível?'],2,5],
 ['Pobre Criatura','🕯️','Ala espiritual',['Gueba paga algum pecado de vida passada. Pedido recusado, viagem, quartos e aniversário seriam etapas de purificação. Hipótese de natureza quase religiosa e tragicômica.'],1,4],
-['Não Pessoa','🤖','Escola radical',['Gueba seria casca vazia, NPC que cumpre funções sociais sem a reação esperada. Sem fundamento científico; representa o limite da capacidade explicativa das demais hipóteses.'],1,5]];
-const seen=new Set();
+['Não Pessoa','🤖','Escola radical',['Gueba seria casca vazia, NPC que cumpre funções sociais sem a reação esperada. Sem fundamento científico; representa o limite da capacidade explicativa das demais hipóteses.'],1,5],
+['Grupo Obcecado','🔬','Autocrítica coletiva',['Gueba seguiu em frente; o grupo, não. O verdadeiro enigma seria por que adultos passam madrugadas analisando a jaula alheia. Os pesquisadores seriam os verdadeiros domesticados: presos ao caso, sem cadeado, só com um morador. Serve também como autocrítica metodológica.'],4,3]];
+const SL=['brutalizado','domesticado','sodomizado','egregora','sugado','pobre-criatura','nao-pessoa','grupo-obcecado'];const seen=new Set();
 $('#htabs').innerHTML=H.map((h,i)=>`<button role="tab" aria-selected="false" data-h="${i}">${h[1]} ${h[0]}</button>`).join('');
-function hyp(i){const h=H[i];seen.add(i);$('#score').textContent=seen.size+' de 7 hipóteses visitadas'+(seen.size===7?' 🏆':'');
-$('#hp').innerHTML=`<h3 style="margin-top:0">Hipótese do Gueba ${h[0]}</h3><p>${h[3][0]}</p><div class="rate"><span>Atribuição: ${h[2]}</span><span>Plausibilidade <span class="bar"><i style="width:${h[4]*20}%"></i></span></span><span>Nível de absurdo <span class="bar"><i style="width:${h[5]*20}%;background:var(--red)"></i></span></span></div>`;
+function hyp(i){const h=H[i];seen.add(i);$('#score').textContent=seen.size+' de 8 hipóteses visitadas'+(seen.size===8?' 🏆':'');
+$('#hp').innerHTML=`<h3 style="margin-top:0">Hipótese do Gueba ${h[0]}</h3><p>${h[3][0]}</p><div class="rate"><span>Atribuição: ${h[2]}</span><span>Plausibilidade <span class="bar"><i style="width:${h[4]*20}%"></i></span></span><span>Nível de absurdo <span class="bar"><i style="width:${h[5]*20}%;background:var(--red)"></i></span></span></div><p><button class="btn" id="cp">🔗 Copiar link desta hipótese</button></p>`;$('#cp').onclick=()=>{const u=location.href.split('#')[0]+'#hip-'+SL[i];try{navigator.clipboard.writeText(u).then(()=>toast('Link copiado.'),()=>prompt('Copie o link:',u))}catch(e){prompt('Copie o link:',u)}};if(window.GR)graph(i);
 $$('[data-h]').forEach(b=>b.setAttribute('aria-selected',+b.dataset.h===i));$('#pic').textContent=h[1]}
-$$('[data-h]').forEach(b=>b.onclick=()=>hyp(+b.dataset.h));hyp(0);seen.clear();$('#score').textContent='0 de 7 hipóteses visitadas';
-$('#rnd').onclick=()=>{const i=Math.floor(Math.random()*7);hyp(i);$('#hipoteses').scrollIntoView({behavior:'smooth'});toast('Sorteada: Gueba '+H[i][0])};
+$$('[data-h]').forEach(b=>b.onclick=()=>{const i=+b.dataset.h;hyp(i);try{history.replaceState(null,'','#hip-'+SL[i])}catch(e){}});hyp(0);seen.clear();$('#score').textContent='0 de 8 hipóteses visitadas';
+$('#rnd').onclick=()=>{const i=Math.floor(Math.random()*8);hyp(i);$('#hipoteses').scrollIntoView({behavior:'smooth'});toast('Sorteada: Gueba '+H[i][0])};
 // mecanismos
 const M=[
 ['Reforço intermitente','B. F. Skinner','Recompensas irregulares mantêm o comportamento. A esperança de reversão adia a saída. Pergunta: o que ainda havia ali que fazia valer a pena?','Manter a expectativa de experiências positivas'],
@@ -322,11 +368,11 @@ const p=Math.round(w.reduce((a,b)=>a+b)/70*100);$('#tot').textContent=p;$('#mete
 // missão
 $$('.ms').forEach(c=>c.onchange=()=>{const n=$$('.ms:checked').length;$('#mres').textContent='Missão: '+Math.round(n/3*100)+'% concluída.'+(n===3?' Gueba Livre. (Gueba já estava livre, mas tudo bem.)':'')});
 // quiz
-const Q=[['Diante de uma situação absurda, você…',['Analisa com Skinner','Acha que é lição de vida','Rende história pro grupo','Finge que não viu']],
-['Sua maior força é…',['Esperança infinita','Desapego','Estratégia','Ausência de reação']],
-['Na madrugada, você…',['Formula teorias','Medita','Anota tudo pra contar depois','Só observa, vazio']]];
-const R=[1,3,4,6];let qa=[];
-function qz(){const i=qa.length,b=$('#qz');if(i>=Q.length){const c=[0,0,0,0];qa.forEach(a=>c[a]++);const m=c.indexOf(Math.max(...c)),h=R[m];b.innerHTML=`<h3 style="margin-top:0">Resultado: Gueba ${H[h][0]} ${H[h][1]}</h3><p>${H[h][3][0]}</p><button class="btn" id="rs">Refazer</button>`;$('#rs').onclick=()=>{qa=[];qz()};return}
+const Q=[['Diante de uma situação absurda, você…',['Analisa com Skinner','Acha que é lição de vida','Rende história pro grupo','Finge que não viu','Analisa a vida dos outros']],
+['Sua maior força é…',['Esperança infinita','Desapego','Estratégia','Ausência de reação','Memória para detalhes alheios']],
+['Na madrugada, você…',['Formula teorias','Medita','Anota tudo pra contar depois','Só observa, vazio','Debate o caso de novo até as 5h']]];
+const R=[1,3,4,6,7];let qa=[];
+function qz(){const i=qa.length,b=$('#qz');if(i>=Q.length){const c=[0,0,0,0,0];qa.forEach(a=>c[a]++);const m=c.indexOf(Math.max(...c)),h=R[m];b.innerHTML=`<h3 style="margin-top:0">Resultado: Gueba ${H[h][0]} ${H[h][1]}</h3><p>${H[h][3][0]}</p><button class="btn" id="rs">Refazer</button>`;$('#rs').onclick=()=>{qa=[];qz()};return}
 b.innerHTML=`<p><b>${i+1}/${Q.length}.</b> ${Q[i][0]}</p>`+Q[i][1].map((o,j)=>`<button class="btn" style="display:block;margin:4px 0" data-o="${j}">${o}</button>`).join('');
 $$('[data-o]',b).forEach(x=>x.onclick=()=>{qa.push(+x.dataset.o);qz()})}qz();
 // histórico e discussão
@@ -335,6 +381,30 @@ $('#hist').innerHTML=HS.map(h=>`<li>${h[0]} · <a href="#">${h[1]}</a> <span cla
 $('#talk').innerHTML=`<li><b>Saymon:</b> a seção do Airbnb precisa de fonte.<ul class="r"><li><b>Lucas:</b> a fonte é a nossa imaginação.</li><li><b>Renan:</b> imaginação não é fonte confiável. Ainda assim, apoio.</li></ul></li><li><b>José Paulo:</b> proponho fundir Egrégora e Pobre Criatura.<ul class="r"><li><b>Saymon:</b> discordo. Egrégora é superior.</li></ul></li><li><b>Anônimo:</b> o Gueba sabe que existe essa página?<ul class="r"><li><b>Lucas:</b> a história saiu dos homens, mas ele saiu da história. Nunca saberemos.</li></ul></li>`;
 const pd=()=>$$('#tecnico details');$('#pall').onclick=()=>pd().forEach(d=>d.open=true);$('#pnone').onclick=()=>pd().forEach(d=>d.open=false);
 document.addEventListener('click',e=>{const a=e.target.closest('a[href="#tecnico"]');if(a)$('#tecnico details').open=true});
+var GR=0;
+const LB=[["namoro rebaixado","amor","amigo deslocado","ex"],["esperança","vodka e lençol","melhor amigo","ex"],["tolerância?","ficaram","plateia?","ex"],["desapego","lição","impermanência","lição"],["roteiro","personagem","coautor","figurante"],["pecado","purificação","dívida","karma"],["sem reação","—","sem reação","—"],["objeto de estudo","assunto","assunto","nota de rodapé"]];
+const ND={G:[90,210,'Gueba','🐕'],K:[300,50,'Kami','💃'],D:[510,210,'Demo','😎'],M:[300,270,'Mariana','🙋‍♀️'],R:[60,70,'Grupo','🔬']};
+const FACT={G:'Pediu em casamento e ouviu “não”.',K:'Recusou o pedido e a monogamia.',D:'Melhor amigo e dono do apartamento no Alamoana.',M:'Procurou Gueba e depois terminou com Demo.',R:'Passou madrugadas analisando o caso.'};
+function graph(i){const l=LB[i],E=[['G','K',l[0]],['K','D',l[1]],['G','D',l[2]],['D','M',l[3]]];if(i===7)E.push(['R','G','obcecado']);
+let v='<svg viewBox="0 0 600 320" role="img" aria-label="Mapa relacional" style="width:100%;max-width:640px;display:block;margin:auto">';
+E.forEach(e=>{const a=ND[e[0]],b=ND[e[1]];v+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="var(--lk)" stroke-width="2" stroke-dasharray="${i===6?'4 4':'0'}"/><text x="${(a[0]+b[0])/2}" y="${(a[1]+b[1])/2}" text-anchor="middle" font-size="12" fill="var(--tx)" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">${e[2]}</text>`});
+Object.keys(ND).forEach(k=>{const n=ND[k];v+=`<g data-n="${k}" style="cursor:pointer;opacity:${k==='R'&&i!==7?.25:1}"><circle cx="${n[0]}" cy="${n[1]}" r="26" fill="var(--box)" stroke="var(--lk)" stroke-width="2"/><text x="${n[0]}" y="${n[1]+8}" text-anchor="middle" font-size="24">${n[3]}</text><text x="${n[0]}" y="${n[1]+46}" text-anchor="middle" font-size="13" font-weight="600" fill="var(--tx)">${n[2]}</text></g>`});
+$('#map').innerHTML=v+'</svg>';$$('[data-n]').forEach(g=>g.onclick=()=>toast(FACT[g.dataset.n]));$('#mapsel').value=i}
+$('#mapsel').innerHTML=H.map((h,i)=>`<option value="${i}">${h[0]}</option>`).join('');$('#mapsel').onchange=e=>graph(+e.target.value);
+GR=1;graph(0);
+function go(){if(location.hash==='#tecnico')$('#tecnico details').open=true;const m=location.hash.match(/^#hip-(.+)$/);if(m){const i=SL.indexOf(m[1]);if(i>=0){hyp(i);$('#hipoteses').scrollIntoView()}}}
+addEventListener('hashchange',go);go();
+// extras
+$('#nude').onclick=()=>{$('#meter').value=100;$('#tot').textContent=100;const c=$('#cage');c.textContent='🐕🚪🙈';c.classList.add('shake');setTimeout(()=>c.classList.remove('shake'),1300);$('#cagetxt').textContent='Ele entrou. Pelado. A jaula agora tem um morador.';toast('Estágio final alcançado.')};
+$('#cage').onclick=()=>toast('Não mexa na jaula.');
+$('#rbtn').onclick=()=>{$('#rsp').value='';toast('Resposta arquivada em “Documento em atualização”. Prazo de análise: 30 madrugadas.')};
+const DC=['Aceito com correções madrugais','Rejeitado, mas com carinho','Aceito, desde que o Gueba concorde','Enviado a outra madrugada'];$('#dec').onclick=()=>{$('#decv').textContent=DC[Math.floor(Math.random()*DC.length)]};
+let lc=0;$('.logo').onclick=()=>{if(++lc>=5){lc=0;document.body.classList.toggle('mono');toast('Modo Radiohead: Gueba está no quarto ao lado.')}};
+let kb='';addEventListener('keydown',e=>{if(/input|textarea|select/i.test(e.target.tagName))return;kb=(kb+e.key).slice(-5).toLowerCase();if(kb==='jaula'){$('#meter').value=100;$('#tot').textContent=100;$('#cage').textContent='🔒🐕';toast('Código secreto: a jaula não precisa de cadeado.')}});
+$('#an').onclick=()=>{anon=!anon;try{localStorage.setItem('an',anon?'1':'0')}catch(e){}$$('*').forEach(()=>0);const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())if(n.__o!==undefined)n.nodeValue=n.__o;apply()};
+$('#pr').onclick=()=>{$$('details').forEach(d=>d.open=true);document.body.classList.add('op');print()};
+addEventListener('afterprint',()=>document.body.classList.remove('op'));addEventListener('beforeprint',()=>$$('#tecnico details').forEach(d=>d.open=true));
+apply();new MutationObserver(()=>{clearTimeout(apply._t);apply._t=setTimeout(apply,30)}).observe(document.body,{childList:true,subtree:true});
 // busca
 $('#q').oninput=e=>{const v=e.target.value.toLowerCase().trim();if(!v)return;const hs=$$('h2,h3,summary,.tabs button').find(x=>x.textContent.toLowerCase().includes(v));if(hs){hs.scrollIntoView({behavior:'smooth',block:'center'})}};
 $('#q').onkeydown=e=>{if(e.key==='Enter'&&!$$('h2,h3,summary,.tabs button').some(x=>x.textContent.toLowerCase().includes(e.target.value.toLowerCase())))toast('Não há resultados. Você quis dizer “jaula”?')};
