@@ -4,110 +4,492 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Wikigueba: um dossiê humorístico em formato de enciclopédia.">
-<meta property="og:title" content="Wikigueba · O Enigma da Jaula">
-<meta property="og:description" content="Um dossiê humorístico, científico e levemente preocupante.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#0645ad">
-<title>Enigma de Gueba – Wikigueba, a enciclopédia da jaula</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📜</text></svg>">
+<meta name="description" content="Museu Nacional da Jaula: a exposição permanente do Enigma de Gueba.">
+<meta property="og:title" content="Museu Nacional da Jaula · O Enigma de Gueba">
+<meta property="og:description" content="Exposição permanente. Entrada franca. Não toque na jaula.">
+<meta name="theme-color" content="#0d0d0f">
+<title>Museu Nacional da Jaula · O Enigma de Gueba</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23173d33'/%3E%3Cpath d='M6 26h20M8 26V13M24 26V13M5 13 16 6l11 7zM12 26V15M16 26V15M20 26V15' stroke='%23ecd394' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Public+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap">
 <style>
-:root{--bg:#fff;--bg2:#f8f9fa;--tx:#202122;--mut:#54595d;--ln:#a2a9b1;--lk:#0645ad;--vis:#6b4ba1;--red:#ba0000;--box:#eaf3ff;--warn:#fef6e7;--warnb:#fc3;--ok:#d5fdf4}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101418;--bg2:#1b2026;--tx:#eaecf0;--mut:#a2a9b1;--ln:#3a4048;--lk:#88a3e8;--vis:#b9a1e6;--red:#ff6e6e;--box:#162235;--warn:#2b2411;--warnb:#a38100;--ok:#0f2f28}}
-:root[data-theme=dark]{--bg:#101418;--bg2:#1b2026;--tx:#eaecf0;--mut:#a2a9b1;--ln:#3a4048;--lk:#88a3e8;--vis:#b9a1e6;--red:#ff6e6e;--box:#162235;--warn:#2b2411;--warnb:#a38100;--ok:#0f2f28}
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*,*::before,*::after{box-sizing:inherit}
-body{margin:0;background:var(--bg2);color:var(--tx);font:15px/1.65 "Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-a{color:var(--lk);text-decoration:none}a:hover{text-decoration:underline}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--lk);outline-offset:2px}
-header{background:var(--bg);border-bottom:1px solid var(--ln);display:flex;gap:14px;align-items:center;padding:8px 16px;flex-wrap:wrap;position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
-.logo{font:700 20px Georgia,"Linux Libertine",serif;color:var(--tx)}.logo small{display:block;font:11px sans-serif;color:var(--mut)}
-header input{flex:1;min-width:140px;max-width:420px;padding:6px 10px;border:1px solid var(--ln);background:var(--bg2);color:var(--tx);border-radius:2px}
-header button,.btn{border:1px solid var(--ln);background:var(--bg);color:var(--tx);padding:5px 10px;border-radius:2px;cursor:pointer;font:inherit}
-header button:hover,.btn:hover{background:var(--box)}
-.wrap{display:flex;gap:0;max-width:1200px;margin:0 auto;align-items:flex-start}
-nav.side{width:200px;flex:none;padding:16px;position:sticky;top:64px;font-size:13px}
-nav.side a{display:block;padding:2px 0}nav.side b{display:block;margin:12px 0 4px;color:var(--mut);font-weight:600}
-main{flex:1;min-width:0;background:var(--bg);border:1px solid var(--ln);border-top:0;padding:20px 28px 40px}
-h1{font:400 30px Georgia,"Linux Libertine",serif;border-bottom:1px solid var(--ln);margin:0 0 4px;padding-bottom:4px}
-h2{font:400 23px Georgia,serif;border-bottom:1px solid var(--ln);margin:28px 0 10px;padding-bottom:3px}
-h3{font-size:17px;margin:18px 0 6px}
-.sub{color:var(--mut);font-size:13px;margin-bottom:10px}
-.hat{font-style:italic;padding-left:20px;margin:6px 0 12px;font-size:14px}
-.msg{background:var(--warn);border:1px solid var(--warnb);border-left:8px solid var(--warnb);padding:8px 12px;margin:10px 0;font-size:14px}
-.msg.ok{background:var(--ok);border-color:#14866d}
-.infobox{float:right;width:290px;margin:0 0 14px 20px;border:1px solid var(--ln);background:var(--bg2);font-size:13px}
-.infobox h4{margin:0;background:#a3c1ff;color:#000;text-align:center;padding:6px;font-size:15px}
-.infobox .pic{text-align:center;font-size:64px;padding:10px;background:var(--box)}
-.infobox table{width:100%;border-collapse:collapse}.infobox td,.infobox th{padding:4px 8px;vertical-align:top;text-align:left;border-top:1px solid var(--ln)}.infobox th{width:42%;color:var(--mut);font-weight:600}
-.toc{display:inline-block;border:1px solid var(--ln);background:var(--bg2);padding:8px 16px;margin:10px 0;font-size:14px}.toc ol{margin:4px 0;padding-left:18px}
-sup.f,.cn{font-size:11px;cursor:pointer;color:var(--lk)}.cn{color:var(--lk);font-style:normal}
-.tip{position:fixed;z-index:20;max-width:280px;background:var(--bg);border:1px solid var(--ln);box-shadow:0 2px 8px #0004;padding:8px 10px;font-size:13px;display:none;pointer-events:none}
-.tabs{display:flex;flex-wrap:wrap;gap:2px;border-bottom:1px solid var(--ln)}
-.tabs button{border:1px solid var(--ln);border-bottom:0;background:var(--bg2);color:var(--lk);padding:6px 10px;cursor:pointer;font:inherit;font-size:13px}
-.tabs button[aria-selected=true]{background:var(--bg);color:var(--tx);font-weight:600}
-.panel{border:1px solid var(--ln);border-top:0;padding:12px 16px}
-.rate{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:8px}
-.bar{height:8px;background:var(--bg2);border:1px solid var(--ln);width:120px;display:inline-block;vertical-align:middle}.bar i{display:block;height:100%;background:var(--lk)}
-details{border:1px solid var(--ln);margin:6px 0;background:var(--bg2)}summary{cursor:pointer;padding:8px 12px;font-weight:600}details>div{padding:4px 14px 12px}
-table.w{border-collapse:collapse;width:100%;font-size:14px}table.w th,table.w td{border:1px solid var(--ln);padding:6px 8px;text-align:left}table.w th{background:var(--box)}
-.tl{border-left:3px solid var(--ln);margin-left:8px}
-.tl button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--tx);padding:6px 0 6px 16px;cursor:pointer;font:inherit;position:relative}
-.tl button::before{content:"";position:absolute;left:-9px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--lk)}
-.tl button.on{font-weight:600}.tl .d{display:none;padding:0 0 8px 16px;color:var(--mut);font-size:14px}.tl .d.on{display:block}
-.quote{border-left:4px solid var(--ln);margin:12px 0;padding:4px 14px;color:var(--mut);font-style:italic}
-.meter{width:100%;accent-color:var(--lk)}
-.hist li,.talk li{margin:3px 0;font-size:13px}.hist .m{color:var(--mut)}
-.talk .r{margin-left:22px;border-left:2px solid var(--ln);padding-left:10px}
-.cage{font-size:34px;text-align:center;margin:6px 0;min-height:48px}
-footer{max-width:1200px;margin:0 auto;padding:16px;font-size:12px;color:var(--mut)}
-#toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#202122;color:#fff;padding:8px 14px;border-radius:4px;display:none;z-index:30;font-size:13px}
-.paper{border:1px solid var(--ln);border-top:4px solid var(--lk);background:var(--bg2);margin:16px 0 26px;clear:both;font-family:Georgia,"Linux Libertine",serif}
-.paper .ph{padding:16px 24px 6px;text-align:center}.paper .ph .k{font:12px "Segoe UI",sans-serif;color:var(--mut)}
-.paper h2.pt{font:700 21px/1.3 Georgia,serif;border:0;margin:6px 0}.paper .au{font-size:14px;color:var(--mut);margin:0 0 6px}
-.paper .ab{margin:6px 24px 10px;padding:10px 16px;background:var(--bg);border:1px solid var(--ln);font-size:14.5px;text-align:justify}
-.paper .kw{margin:0 24px 10px;font-size:13px}.paper .tb{margin:0 24px 10px;display:flex;gap:8px;flex-wrap:wrap}
-.paper details{border:0;border-top:1px solid var(--ln);background:none;margin:0}.paper summary{font:700 16px Georgia,serif;padding:10px 24px}
-.paper details>div{padding:0 24px 14px;text-align:justify;line-height:1.75;max-width:78ch;margin:0 auto}
-.paper h4{margin:12px 0 4px;font-size:15px}.paper table.w{font-size:13px}.paper .fg{font-size:12.5px;color:var(--mut);text-align:left;margin:4px 0 10px}
-.paper ol.rf{font-size:13px;padding-left:20px}
-html{scroll-padding-top:72px}.gl{border-bottom:1px dotted var(--lk);cursor:help}
-dl.g dt{font-weight:700;margin-top:8px}dl.g dd{margin:0 0 0 14px;color:var(--mut)}
-.shake{animation:sh .4s 3}@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-body.mono{filter:grayscale(1)}
-@media print{header,nav.side,.tb,.btn,#toast,.noprint{display:none!important}.wrap{display:block}main{border:0}body.op main>*:not(#tecnico){display:none!important}}
-@media(max-width:860px){nav.side{display:none}main{padding:14px}.infobox{float:none;width:100%;margin:0 0 14px}}
-@media(prefers-reduced-motion:no-preference){.panel,.tl .d.on{animation:f .25s}@keyframes f{from{opacity:0}to{opacity:1}}}
+:root{
+  --verde:#173d33;--verde2:#1f5144;--azul:#22378a;--sangue:#6e1a26;--breu:#0d0d0f;--breu2:#1b1b1f;--ocre:#b5782a;--musgo:#3d4a2a;
+  --label:#fbfaf6;--tinta:#16140f;--tinta2:#4a463d;--vinil:#f3efe4;--vinil2:#d9d4c6;--ouro:#ecd394;--ouro2:#c9a45c;--alerta:#9b2335;
+  --display:"Bodoni Moda",Didot,"Times New Roman",serif;--sans:"Public Sans",system-ui,sans-serif;
+  --gutter:clamp(20px,6vw,96px);--ease:cubic-bezier(.16,1,.3,1);
+  color-scheme:dark;accent-color:var(--ouro);caret-color:var(--ouro);scrollbar-color:var(--ouro2) var(--breu)}
+*,*::before,*::after{box-sizing:border-box}
+::selection{background:var(--ouro);color:var(--tinta)}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--verde);color:var(--vinil);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+svg.ic{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+p{margin:0 0 1em;text-wrap:pretty}
+h3{text-wrap:balance}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* barra do museu */
+.bar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:20px;padding:0 var(--gutter);height:64px;background:var(--breu);border-bottom:1px solid #2a2a2e}
+.marca{display:flex;align-items:center;gap:12px;font:800 13px/1.15 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:default;user-select:none}
+.marca svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:1.5}
+.planta{margin-left:auto;position:relative}
+.planta summary{list-style:none;display:flex;align-items:center;gap:8px;padding:9px 14px;border:1.5px solid #3a3a40;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.planta summary::-webkit-details-marker{display:none}
+.planta summary:hover,.planta[open] summary{border-color:var(--vinil)}
+.planta ol{position:absolute;right:0;top:calc(100% + 8px);margin:0;padding:10px 0;width:min(320px,calc(100vw - 32px));background:var(--breu);border:1px solid #33333a;box-shadow:0 20px 40px rgba(0,0,0,.55);list-style:none;counter-reset:s;max-height:calc(100svh - 96px);overflow:auto}
+.planta li a{display:flex;gap:14px;padding:9px 18px;text-decoration:none;font-size:15px}
+.planta li a::before{counter-increment:s;content:counter(s);width:24px;color:var(--ouro);font-weight:800;font-size:13px;font-variant-numeric:tabular-nums}
+.planta li a:hover{background:var(--breu2)}
+/* tipografia de sala */
+.sala{padding:112px var(--gutter);position:relative}
+.sala>h2,.cab h2{font:400 clamp(2.5rem,6vw,4.6rem)/1 var(--display);letter-spacing:-.015em;margin:0 0 18px;text-wrap:balance}
+.cab{display:grid;grid-template-columns:auto 1fr;column-gap:24px;align-items:start;margin-bottom:40px}
+.cab .placa-n{grid-row:span 2;width:56px;height:56px;border:1.5px solid currentColor;border-radius:50%;display:grid;place-items:center;font:400 1.5rem var(--display);margin-top:6px}
+.cab p{max-width:50ch;margin:0;opacity:.92}
+.texto-parede{max-width:52ch}
+/* entrada */
+.entrada{min-height:calc(100svh - 64px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;padding:56px var(--gutter) 80px;background:radial-gradient(120% 80% at 70% 30%,#1f4e41 0%,var(--verde) 60%)}
+.entrada h1{font:400 clamp(3.4rem,8.6vw,7rem)/.92 var(--display);letter-spacing:-.02em;margin:0 0 28px;text-wrap:balance}
+.entrada h1 span{display:block;font-style:italic;font-size:clamp(1.6rem,3.2vw,2.8rem);letter-spacing:.005em;margin-top:18px;color:var(--ouro)}
+.entrada .texto-parede{max-width:46ch;font-size:17.5px;line-height:1.65;margin:0 0 28px}
+.capitular::first-letter{font:700 3.4em/.8 var(--display);float:left;margin:.08em .1em 0 0}
+.avisos{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin:0 0 32px;padding:0;list-style:none}
+.avisos li{display:flex;align-items:center;gap:8px}
+.entrar{display:inline-flex;align-items:center;gap:12px;padding:16px 26px;background:var(--vinil);color:var(--tinta);font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:background-color .2s}
+.entrar:hover{background:var(--ouro)}
+/* quadro, etiqueta */
+.obra{margin:0;position:relative}
+.moldura{background:#c9a45c;padding:14px;box-shadow:inset 0 0 0 1px #7a5a22,inset 0 0 0 4px #d9b871,inset 0 0 0 5px #8a6a2e,0 30px 60px -20px rgba(0,0,0,.65),0 8px 16px rgba(0,0,0,.35)}
+.moldura.preta{background:#111;padding:10px;box-shadow:0 30px 60px -20px rgba(0,0,0,.65),0 8px 16px rgba(0,0,0,.35)}
+.passe{background:var(--label);padding:clamp(14px,3vw,32px)}
+.tela{aspect-ratio:4/5;background:#e7e2d5;display:grid;place-items:center;overflow:hidden}
+.tela img{width:100%;height:100%;object-fit:cover;display:block}
+.restauro{display:grid;justify-items:center;gap:8px;color:var(--tinta2);text-align:center;font-size:13px;padding:16px}
+.restauro svg{width:56px;height:56px;stroke:currentColor;fill:none;stroke-width:1.3}
+.restauro b{font:italic 400 1.2rem var(--display);color:var(--tinta)}
+.desenho{width:78%;stroke:var(--tinta);fill:none;stroke-width:1.6;stroke-linecap:round}
+.etiqueta{background:var(--label);color:var(--tinta);padding:14px 16px 16px;font-size:14px;line-height:1.5;max-width:340px;margin-top:22px;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.etiqueta :is(h2,h3,h4){font:700 15px/1.3 var(--sans);margin:0}.etiqueta :is(h2,h3,h4) i{font-weight:400}
+.etiqueta .tec{color:var(--tinta2);margin:2px 0 8px;font-size:13.5px}
+.etiqueta p{margin:0}
+.faixa{display:inline-flex;align-items:center;gap:6px;margin-top:10px;border:1.5px solid currentColor;background:none;padding:4px 12px 4px 7px;font-size:12.5px;font-weight:800;letter-spacing:.02em;border-radius:999px;transition:background-color .2s,color .2s}
+.etiqueta .faixa{color:var(--tinta)}
+.faixa:hover{background:var(--tinta);color:var(--label)}
+.claro .faixa:hover,.faixa.inv:hover{background:var(--vinil);color:var(--tinta)}
+.faixa svg{width:14px;height:14px;fill:currentColor;stroke:none}
+/* corredor */
+.cronologia{padding:112px 0 72px}
+.cronologia .cab{padding:0 var(--gutter)}
+.corredor{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--gutter);padding:8px var(--gutter) 24px;scrollbar-width:thin;overscroll-behavior-x:contain}
+.parede{flex:none;width:min(560px,88vw);scroll-snap-align:center;padding:52px clamp(24px,4vw,56px) 44px;display:grid;align-content:start;justify-items:center;position:relative;background:var(--cor)}
+.parede .numsala{position:absolute;top:18px;left:22px;font-size:11.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.parede .moldura{width:min(340px,100%)}
+.parede .passe{padding:18px}
+.parede .tela{aspect-ratio:4/3}
+.parede .etiqueta{justify-self:end;margin-right:-8px}
+.parede.spot{background:radial-gradient(60% 55% at 50% 30%,#3a3a3f 0%,var(--breu) 70%)}
+.trilho{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--gutter);font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.setas{display:flex;gap:8px}
+.setas button{width:44px;height:44px;border:1.5px solid rgba(243,239,228,.5);background:none;display:grid;place-items:center;transition:border-color .2s,background-color .2s}
+.setas button:hover{border-color:var(--vinil);background:rgba(243,239,228,.08)}
+/* airbnb: vitrines */
+.airbnb{background:var(--musgo)}
+.maquetes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1080px}
+.vitrine{background:rgba(13,13,15,.35);border:1px solid rgba(243,239,228,.25);padding:28px;display:grid;gap:18px;text-align:left;color:inherit;transition:border-color .25s,background-color .25s}
+.vitrine:hover{border-color:rgba(243,239,228,.6)}
+.vitrine[aria-pressed=true]{background:rgba(13,13,15,.6);border-color:var(--ouro)}
+.vitrine svg.planta-baixa{width:100%;height:auto;stroke:var(--vinil);fill:none;stroke-width:1.4}
+.vitrine h3{font:400 1.7rem/1.1 var(--display);margin:0}
+.vitrine p{margin:0;opacity:.9;font-size:15.5px}
+.vitrine .selo{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro)}
+/* genealogia */
+.genealogia{background:var(--sangue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.chips button{background:none;border:1.5px solid rgba(243,239,228,.45);padding:8px 15px;font-size:14px;font-weight:600;border-radius:999px;transition:background-color .2s,border-color .2s,color .2s}
+.chips button:hover{border-color:var(--vinil)}
+.chips button[aria-pressed=true]{background:var(--vinil);color:var(--sangue);border-color:var(--vinil)}
+.mapa{width:100%;max-width:880px;display:block;margin:24px auto 0;overflow:visible}
+.mapa .ln{stroke:var(--vinil);stroke-width:1.5;fill:none}
+.mapa .rot{font:italic 400 19px var(--display);fill:var(--ouro);paint-order:stroke;stroke:var(--sangue);stroke-width:8px}
+.mapa .nome{font:800 15px var(--sans);fill:var(--vinil);letter-spacing:.08em;text-transform:uppercase}
+.mapa .nome-v{font-size:12px;letter-spacing:.02em}
+.mapa .papel{font:400 13px var(--sans);fill:var(--vinil2)}
+.mapa circle{fill:var(--sangue);stroke:var(--vinil);stroke-width:1.5;transition:fill .2s}
+.mapa g[data-p]{cursor:pointer;outline:none}.mapa g[data-p]:hover circle,.mapa g[data-p]:focus-visible circle{fill:var(--vinil)}
+.mapa .ini{font:400 22px var(--display);fill:var(--vinil);pointer-events:none}
+.mapa g[data-p]:hover :is(.ini,.nome),.mapa g[data-p]:focus-visible :is(.ini,.nome){fill:var(--sangue)}
+.ficha{max-width:52ch;margin:28px auto 0;text-align:center;font:italic 1.2rem/1.5 var(--display);min-height:3em}
+/* paradoxo */
+.paradoxo{background:var(--breu)}
+.faixa.inv{color:var(--vinil)}
+.placar+.faixa{margin-top:12px}
+.loja .faixa{margin:0 0 4px}
+.perguntas{list-style:none;padding:0;margin:0 0 56px;display:grid;gap:0;counter-reset:q;max-width:1100px}
+.perguntas li{counter-increment:q;display:grid;grid-template-columns:72px 1fr;gap:16px;padding:26px 0;border-top:1px solid #2e2e34;font:400 clamp(1.35rem,2.6vw,2rem)/1.3 var(--display)}
+.perguntas li::before{content:counter(q,upper-roman);font:italic 400 1.1rem/2 var(--display);color:var(--ouro)}
+.citacao{margin:0;max-width:40ch;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1.4 var(--display);color:var(--ouro)}
+.citacao::before{content:"“"}.citacao::after{content:"”"}
+.citacao+cite{display:block;margin-top:14px;font:600 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;font-style:normal;opacity:.8}
+/* escolas */
+.escolas{background:var(--azul)}
+.salao{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:48px;align-items:start;max-width:1180px}
+.lista-escolas{list-style:none;margin:0;padding:0;border-top:1px solid rgba(243,239,228,.3)}
+.lista-escolas button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 4px;border:0;border-bottom:1px solid rgba(243,239,228,.3);background:none;text-align:left;font:400 1.35rem/1.2 var(--display);transition:padding .25s var(--ease),color .2s}
+.lista-escolas button:hover{padding-left:12px}
+.lista-escolas button[aria-selected=true]{color:var(--ouro);padding-left:12px}
+.lista-escolas button .v{width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;flex:none}
+.lista-escolas button.visto .v{background:currentColor}
+.placar{margin-top:18px;font-size:14px;font-weight:600;opacity:.9}
+.salao>*,.escola>*{min-width:0}
+.escola{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:start}
+.escola h3{font:400 clamp(2.2rem,4.5vw,3.6rem)/1 var(--display);margin:0 0 6px}
+.escola .atrib{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ouro);margin:0 0 20px}
+.escola p.tese{font-size:18px;max-width:46ch}
+.ficha-tec{background:var(--label);color:var(--tinta);padding:20px;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.ficha-tec dl{margin:0;display:grid;gap:14px}
+.ficha-tec dt{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta2)}
+.ficha-tec dd{margin:4px 0 0}
+.escala{display:flex;gap:4px}.escala i{width:100%;height:8px;background:#dcd6c8}.escala i.on{background:var(--tinta)}.escala.abs i.on{background:var(--alerta)}
+.acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border:1.5px solid var(--vinil);background:none;font-weight:800;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;transition:background-color .2s,color .2s}
+.btn:hover{background:var(--vinil);color:var(--tinta)}
+.btn.cheio{background:var(--vinil);color:var(--tinta)}.btn.cheio:hover{background:var(--ouro);border-color:var(--ouro)}
+.btn.escuro{border-color:var(--tinta);color:var(--tinta)}.btn.escuro:hover{background:var(--tinta);color:var(--label)}
+.btn.mini{padding:6px 10px;font-size:12px}
+.btn:disabled{opacity:.45;cursor:default;pointer-events:none}
+.troca{animation:surge .5s var(--ease)}@keyframes surge{from{opacity:0;transform:translateY(10px)}}
+/* domesticado */
+.domesticado{background:var(--verde2)}
+.premissa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;max-width:1180px;margin-bottom:64px}
+.vitrines-mec{max-width:1180px;background:var(--label);color:var(--tinta);padding:8px clamp(16px,3vw,32px);box-shadow:0 20px 40px -16px rgba(0,0,0,.45)}
+.mec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 220px;gap:8px 32px;padding:20px 0;border-bottom:1px solid #ddd6c6;align-items:start}
+.mec:last-child{border-bottom:0}
+.mec h3{font:400 1.45rem/1.15 var(--display);margin:0}
+.mec .autor{display:block;margin-top:4px;font-size:13.5px;font-style:italic;color:var(--tinta2)}
+.mec p{margin:0;font-size:15px;color:#2b2822}
+.mec label{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;font-size:13px;font-weight:600}
+.mec input{grid-column:1/-1;width:100%;accent-color:var(--tinta)}
+.mec output{font-variant-numeric:tabular-nums;font-weight:800}
+.instalacao{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;max-width:1180px;margin-top:88px}
+.palco{aspect-ratio:1;display:grid;place-items:center;background:radial-gradient(50% 50% at 50% 42%,#2c2c31 0%,var(--breu) 72%);position:relative}
+.palco svg{width:70%;stroke:var(--vinil);fill:none;stroke-width:1.4;stroke-linecap:round}
+#porta{transform-box:view-box;transform-origin:150px 110px;transition:transform .7s var(--ease)}
+#morador{transition:opacity .5s,transform .7s var(--ease)}
+.palco.treme{animation:treme .4s 3}@keyframes treme{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.titulo-inst{font:400 2rem/1.1 var(--display);margin:0 0 12px}
+.nivel{font:400 clamp(4rem,9vw,6rem)/1 var(--display);font-variant-numeric:tabular-nums;margin:0}
+.nivel small{font-size:.35em;vertical-align:.9em;margin-left:4px}
+.medidor{height:6px;background:rgba(243,239,228,.2);margin:16px 0}.medidor i{display:block;height:100%;width:0;background:var(--ouro);transition:width .6s var(--ease)}
+.estado{font:italic 1.35rem/1.4 var(--display);color:var(--ouro);min-height:2.8em;margin:0 0 20px}
+.modelo{width:100%;border-collapse:collapse;margin-top:64px;max-width:1180px;font-size:15px;font-variant-numeric:tabular-nums}
+.modelo caption{text-align:left;font:400 1.6rem var(--display);margin-bottom:12px}
+.modelo th,.modelo td{text-align:left;padding:12px 12px 12px 0;border-bottom:1px solid rgba(243,239,228,.25);vertical-align:top}
+.modelo th{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro)}
+.modelo td:last-child{text-align:right;white-space:nowrap}
+/* missão */
+.missao{background:var(--ocre);color:var(--tinta)}
+.missao .cab .placa-n{border-color:var(--tinta)}
+.livro{max-width:760px;background:var(--label);padding:28px clamp(20px,4vw,40px);box-shadow:0 20px 40px -16px rgba(0,0,0,.4)}
+.livro label{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #ddd6c6;cursor:pointer;font-size:17px}
+.livro label:last-of-type{border-bottom:0}
+.livro input{-webkit-appearance:none;appearance:none;width:22px;height:22px;margin:2px 0 0;border:2px solid var(--tinta);background:var(--label) center/16px no-repeat;cursor:pointer}
+.livro input:checked{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12.5l5 5L20 6' fill='none' stroke='%2316140f' stroke-width='3'/%3E%3C/svg%3E")}
+.livro input:focus-visible{outline:2px solid var(--ouro2);outline-offset:2px}
+.livro input:checked+span{text-decoration:line-through;text-decoration-thickness:1.5px;color:var(--tinta2)}
+.livro .res{margin:16px 0 0;font:italic 1.2rem var(--display)}
+/* pesquisa */
+.pesquisa{background:var(--breu)}
+.form-pesquisa{max-width:760px;background:var(--label);color:var(--tinta);padding:32px clamp(20px,4vw,40px)}
+.form-pesquisa .q{font:400 1.7rem/1.2 var(--display);margin:6px 0 20px}
+.form-pesquisa .passo{margin:18px 0 0;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta2)}
+.opcoes{display:grid;gap:8px}
+.opcoes button{text-align:left;padding:14px 16px;border:1.5px solid #cfc8b8;background:none;color:var(--tinta);font-size:16px;transition:border-color .2s,background-color .2s}
+.opcoes button:hover{border-color:var(--tinta);background:#f1ede3}
+/* fim */
+.fim{background:var(--verde);text-align:center}
+.fim .pergunta-final{font:italic 400 clamp(2rem,5vw,3.8rem)/1.15 var(--display);max-width:22ch;margin:0 auto 40px;text-wrap:balance;color:var(--ouro)}
+.fim .texto-parede{margin:0 auto 1em;text-align:left}
+.fim .epilogo{font:400 clamp(1.4rem,2.6vw,1.9rem)/1.4 var(--display);max-width:36ch;margin:48px auto 0}
+/* reclamações, glossário, arquivo */
+.reclamacoes{background:var(--sangue)}
+.reclamacoes textarea{display:block;width:100%;max-width:760px;min-height:140px;padding:16px;background:var(--label);color:var(--tinta);border:0;font:16px/1.5 var(--sans);resize:vertical;margin:0 0 16px}
+.reclamacoes textarea::placeholder{color:var(--tinta2)}
+.aviso-curadoria{max-width:60ch;border:1.5px solid rgba(243,239,228,.5);padding:16px 18px;margin:0 0 24px;font-size:15px}
+.glossario{background:var(--azul)}
+.verbetes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;margin:0;max-width:1180px;border-top:1px solid rgba(243,239,228,.35)}
+.verbetes div{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid rgba(243,239,228,.35);align-items:baseline}
+.verbetes dt{font:400 1.6rem/1.1 var(--display);margin:0}
+.verbetes dd{margin:0;font-size:15.5px;color:var(--vinil)}
+.arquivo{background:var(--breu)}
+.arquivo-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;max-width:1180px}
+.arquivo h3{font:400 1.8rem var(--display);margin:0 0 16px}
+.registro{list-style:none;padding:0;margin:0}
+.registro li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #2e2e34;font-size:15px}
+.registro time{color:var(--ouro);font-variant-numeric:tabular-nums;font-weight:600;font-size:14px}
+.registro small{display:block;color:var(--vinil2);font-size:14px}
+.mesa{list-style:none;padding:0;margin:0}
+.mesa>li{padding:14px 0;border-bottom:1px solid #2e2e34;font-size:15px}
+.mesa ul{list-style:none;margin:10px 0 0 18px;padding:0 0 0 16px;border-left:1px solid #3a3a40}
+.mesa ul li{padding:6px 0}
+.mesa b{color:var(--ouro)}
+/* catálogo (paper técnico) */
+.biblioteca{background:var(--verde)}
+.paper{max-width:740px;margin:0 auto;background:var(--label);color:var(--tinta);font-family:var(--display);box-shadow:0 30px 60px -24px rgba(0,0,0,.7)}
+.paper .ph{padding:40px clamp(20px,5vw,56px) 12px;text-align:center}.paper .ph .k{margin-top:14px;font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--tinta2)}
+.paper h2.pt{font:400 clamp(1.5rem,3vw,2.1rem)/1.25 var(--display);margin:14px auto 12px;max-width:30ch;text-wrap:balance}
+.paper .au{font-size:15px;color:var(--tinta2);margin:0 0 6px}
+.paper .ab{margin:12px clamp(16px,5vw,56px) 16px;padding:18px 20px;border:1px solid #d9d2c2;font-size:16px;line-height:1.65}
+.paper .kw{margin:0 clamp(16px,5vw,56px) 14px;font-size:14.5px}
+.paper .msg{margin:0 clamp(16px,5vw,56px) 16px!important;font:14px/1.5 var(--sans)!important;border:1px solid #d9b05c;background:#fbf1da;padding:12px 14px}
+.paper .tb{margin:0 clamp(16px,5vw,56px) 20px;display:flex;gap:8px;flex-wrap:wrap}
+.paper .btn{border-color:var(--tinta);color:var(--tinta);font-family:var(--sans)}
+.paper .btn:hover{background:var(--tinta);color:var(--label)}
+.paper details{border-top:1px solid #d9d2c2}
+.paper summary{font:400 1.2rem var(--display);padding:16px clamp(16px,5vw,56px);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.paper summary::-webkit-details-marker{display:none}
+.paper summary::after{content:"+";font:300 1.6rem/1 var(--sans);transition:transform .3s var(--ease)}
+.paper details[open]>summary::after{transform:rotate(45deg)}
+.paper summary:hover{background:#f2eee4}
+.paper details>div{padding:0 clamp(16px,5vw,56px) 24px;line-height:1.75;font-size:17px;max-width:64ch;margin:0 auto}
+.paper h3{margin:20px 0 6px;font:700 15px var(--sans)}
+.paper table.w{border-collapse:collapse;width:100%;font:14px/1.45 var(--sans);text-align:left;margin:10px 0;font-variant-numeric:tabular-nums}
+.paper table.w th,.paper table.w td{border-bottom:1px solid #d9d2c2;padding:8px 10px 8px 0;vertical-align:top}
+.paper table.w th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta2)}
+.paper .fg{font:13px var(--sans);color:var(--tinta2);text-align:left;margin:4px 0 14px}
+.paper .sub{color:var(--tinta2);font-size:15px}
+.paper ol.rf{font:14px/1.55 var(--sans);padding-left:20px;text-align:left}
+.paper #decv{font-family:var(--sans)}
+/* loja */
+.loja{background:var(--ocre);color:var(--tinta);padding:96px var(--gutter) 140px}
+.loja h2{font:400 clamp(2.4rem,5vw,3.6rem)/1 var(--display);margin:0 0 10px}
+.prateleira{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-top:1.5px solid var(--tinta);max-width:1180px}
+.prateleira li{padding:18px 18px 18px 0;border-bottom:1.5px solid var(--tinta);display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.prateleira span{font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.rodape{margin-top:48px;font-size:14px;max-width:62ch}
+/* audioguia + aviso */
+.audio{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translate(-50%,160%);width:min(660px,calc(100vw - 24px));background:var(--breu);color:var(--vinil);border:1px solid #33333a;padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;z-index:50;box-shadow:0 18px 40px rgba(0,0,0,.55);transition:transform .5s var(--ease);visibility:hidden}
+.audio.on{transform:translate(-50%,0);visibility:visible}
+.audio .num{width:46px;height:46px;border-radius:50%;background:var(--ouro);color:var(--tinta);display:grid;place-items:center;font:800 15px var(--sans);font-variant-numeric:tabular-nums}
+.audio p{margin:0;font-size:15px;line-height:1.45}.audio small{display:block;color:var(--vinil2);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.audio .onda{height:3px;background:#333;margin-top:8px;overflow:hidden}.audio .onda i{display:block;height:100%;width:0;background:var(--ouro)}
+.audio.on .onda i{animation:toca 10s linear forwards}@keyframes toca{to{width:100%}}
+.audio button{background:none;border:0;padding:8px;display:grid;place-items:center}
+@media(max-width:900px){
+  .bar{padding:0 16px}
+  .marca span{display:none}
+  .sala{padding:80px 20px}
+  .cronologia{padding:80px 0 56px}.cronologia .cab,.trilho{padding:0 20px}
+  .entrada,.instalacao,.premissa,.arquivo-grade,.salao,.escola,.maquetes{grid-template-columns:1fr;gap:32px}
+  .entrada{padding:36px 20px 64px}
+  .entrada .obra{max-width:340px;justify-self:center;width:100%}
+  .cab{grid-template-columns:1fr}.cab .placa-n{grid-row:auto;width:44px;height:44px;font-size:1.2rem;margin:0 0 14px}
+  .perguntas li{grid-template-columns:44px 1fr}
+  .etiqueta{max-width:none}
+  .mec{grid-template-columns:1fr;gap:10px}
+  .verbetes{grid-template-columns:1fr}.verbetes div{grid-template-columns:1fr;gap:4px}
+  .modelo th:nth-child(2),.modelo td:nth-child(2){display:none}
+  .lista-escolas{display:flex;overflow-x:auto;gap:8px;border:0;padding-bottom:6px}
+  .lista-escolas li{flex:none}
+  .lista-escolas button{border:1.5px solid rgba(243,239,228,.4);padding:10px 14px;font-size:1.1rem;gap:10px}
+  .lista-escolas button:hover,.lista-escolas button[aria-selected=true]{padding-left:14px}
+  .lista-escolas button[aria-selected=true]{border-color:var(--ouro)}
+}
+@media print{
+  .bar,.audio,.tb,.btn,.faixa,.loja{display:none!important}
+  body{background:#fff;color:#000}
+  body.so-catalogo main>*:not(#catalogo){display:none!important}
+  .biblioteca{background:#fff;padding:0}.biblioteca>.cab{display:none}
+  .paper{box-shadow:none;max-width:none}
+  .paper .ab,.paper details>div{text-align:justify;hyphens:auto}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header>
- <div class="logo">Wikigueba<small>A enciclopédia livre (e levemente preocupada)</small></div>
- <input id="q" type="search" placeholder="Pesquisar na Wikigueba…" aria-label="Pesquisar">
- <button id="rnd" title="Ir para uma hipótese aleatória">🎲 Hipótese aleatória</button>
- <button id="th" aria-label="Alternar tema">🌓</button>
- <button id="an" title="Alternar nomes anônimos/reais">🕶️ Nomes: anônimos</button>
- <button id="pr" title="Imprimir só o paper">🖨️ Paper</button>
+<header class="bar">
+  <div class="marca" id="marca"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28h24M6 28V12M26 28V12M3 12 16 4l13 8z"/><path d="M11 28V14M16 28V14M21 28V14"/></svg><span>Museu Nacional<br>da Jaula</span></div>
+  <details class="planta" id="planta">
+    <summary><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>Planta</summary>
+    <ol>
+      <li><a href="#cronologia">Galeria da Cronologia</a></li>
+      <li><a href="#airbnb">O Problema do Airbnb</a></li>
+      <li><a href="#genealogia">Genealogia do Constrangimento</a></li>
+      <li><a href="#paradoxo">O Paradoxo</a></li>
+      <li><a href="#escolas">As Oito Escolas</a></li>
+      <li><a href="#domesticado">Ala do Gueba Domesticado</a></li>
+      <li><a href="#missao">Missão Gueba Livre</a></li>
+      <li><a href="#pesquisa">Pesquisa com o visitante</a></li>
+      <li><a href="#fim">Considerações finais</a></li>
+      <li><a href="#reclamacoes">Livro de reclamações</a></li>
+      <li><a href="#glossario">Glossário</a></li>
+      <li><a href="#arquivo">Arquivo e mesa-redonda</a></li>
+      <li><a href="#catalogo">Catálogo da exposição</a></li>
+      <li><a href="#loja">Loja de presentes</a></li>
+    </ol>
+  </details>
 </header>
-<div class="wrap">
-<nav class="side" aria-label="Navegação">
- <b>Navegação</b><a href="#top">Página principal</a><a href="#tecnico">Versão técnica</a><a href="#cronologia">Cronologia</a><a href="#mapa">Mapa relacional</a><a href="#hipoteses">Hipóteses</a><a href="#domesticado">Domesticação</a><a href="#missao">Missão</a><a href="#contraditorio">Contraditório</a><a href="#glossario">Glossário</a>
- <b>Ferramentas</b><a href="#quiz">Teste: qual hipótese é você?</a><a href="#historico">Histórico de edições</a><a href="#discussao">Discussão</a>
- <b>Placar de leitura</b><div id="score" style="font-size:12px;color:var(--mut)">0 de 8 hipóteses visitadas</div>
-</nav>
-<main id="top">
-<div class="msg"><b>Aviso:</b> este artigo tem caráter humorístico e especulativo. Os conceitos psicológicos são reais, mas sua aplicação ao caso é uma construção interpretativa, não um diagnóstico clínico de ninguém.</div>
-<h1>Enigma de Gueba</h1>
-<div class="sub">Origem: Wikigueba, a enciclopédia da jaula</div>
-<div class="hat">Se você procura o apartamento do condomínio Alamoana, veja <a href="#cronologia" data-go="cronologia">Cronologia</a>.</div>
 
+<main id="topo">
+<section class="entrada" aria-labelledby="t-entrada">
+  <div>
+    <h1 id="t-entrada">O Enigma de Gueba <span>Exposição permanente</span></h1>
+    <p class="texto-parede capitular">Alguns enigmas são resolvidos pela ciência, outros pela filosofia. Este foi condenado a ser debatido por indivíduos embriagados em madrugadas intermináveis. A mostra reúne nove momentos, oito escolas interpretativas e uma jaula que, segundo a curadoria, pode estar destrancada.</p>
+    <ul class="avisos">
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Não toque na jaula</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l5 4V6L7 10z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>Audioguia gratuito</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18v.01"/></svg>Conteúdo satírico</li>
+    </ul>
+    <a class="entrar" href="#cronologia">Iniciar visita <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <figure class="obra">
+    <div class="moldura"><div class="passe"><div class="tela">
+      <svg class="desenho" viewBox="0 0 200 240" role="img" aria-label="Desenho de uma jaula com a porta aberta"><path d="M100 14v20"/><circle cx="100" cy="10" r="6"/><path d="M40 70Q100 20 160 70"/><path d="M40 70v140h120V70"/><path d="M55 60v150M70 52v158M85 46v164M100 44v166M115 46v164M130 52v158M145 60v150"/><path d="M30 210h140M40 120h120"/><path d="M160 120l28 14v76h-28" stroke-dasharray="3 4"/></svg>
+    </div></div></div>
+    <figcaption class="etiqueta">
+      <h2>Autor desconhecido <i>A Jaula</i>, 2025</h2>
+      <div class="tec">Técnica mista: afeto, reforço intermitente e um apartamento no Alamoana.</div>
+      <p>Peça central do acervo. A porta permanece aberta desde a inauguração. Nenhum visitante saiu por ela.</p>
+      <button class="faixa" data-faixa="entrada"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Faixa 01</button>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="cronologia" id="cronologia" aria-labelledby="t-crono">
+  <div class="cab"><span class="placa-n" aria-hidden="true">1</span><h2 id="t-crono">Galeria da Cronologia</h2><p>Nove obras, em ordem aproximada dos fatos. Arraste para o lado ou use as setas. Obras sem foto estão em restauração.</p></div>
+  <div class="corredor" id="corredor" tabindex="0" aria-label="Galeria da cronologia, role para o lado"></div>
+  <div class="trilho"><span>Entrada → Saída</span><div class="setas"><button id="volta" aria-label="Obra anterior"><svg class="ic" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="avanca" aria-label="Próxima obra"><svg class="ic" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+</section>
+
+<section class="sala airbnb" id="airbnb" aria-labelledby="t-air">
+  <div class="cab"><span class="placa-n" aria-hidden="true">2</span><h2 id="t-air">O Problema do Airbnb</h2><p>A distribuição dos quartos em São Paulo é um dos pontos mais controversos do acervo. Não há confirmação de qual configuração ocorreu. Duas maquetes, uma verdade, nenhuma certeza.</p></div>
+  <div class="maquetes">
+    <button class="vitrine" data-air="A" aria-pressed="true">
+            <svg class="planta-baixa" viewBox="0 0 300 140" aria-hidden="true"><rect x="10" y="10" width="280" height="120"/><rect x="30" y="40" width="50" height="70"/><rect x="125" y="40" width="50" height="70"/><rect x="220" y="40" width="50" height="70"/><path d="M290 70h0" /><circle cx="55" cy="58" r="6"/><circle cx="150" cy="58" r="6"/><circle cx="245" cy="58" r="6"/></svg>
+      <h3>Mesmo quarto</h3>
+      <span class="selo">Maquete A</span>
+      <p>Gueba, Demo e Kami no mesmo ambiente. Gueba na posição de testemunha, exposto à proximidade dos dois. Dramaturgia: três camas e um silêncio.</p>
+    </button>
+    <button class="vitrine" data-air="B" aria-pressed="false">
+            <svg class="planta-baixa" viewBox="0 0 300 140" aria-hidden="true"><rect x="10" y="10" width="280" height="120"/><path d="M160 10v120"/><path d="M160 60v30" stroke-dasharray="2 4"/><rect x="40" y="40" width="80" height="70"/><circle cx="65" cy="58" r="6"/><circle cx="95" cy="58" r="6"/><rect x="205" y="40" width="50" height="70"/><circle cx="230" cy="58" r="6"/><path d="M220 52a10 10 0 0 1 20 0M218 52v8M242 52v8"/></svg>
+      <h3>Quartos separados</h3>
+      <span class="selo">Maquete B</span>
+      <p>Demo e Kami num quarto; Gueba isolado no outro, possivelmente ouvindo Radiohead enquanto os acontecimentos se desenrolavam ao lado.</p>
+    </button>
+  </div>
+</section>
+
+<section class="sala genealogia" id="genealogia" aria-labelledby="t-gen">
+  <div class="cab"><span class="placa-n" aria-hidden="true">3</span><h2 id="t-gen">Genealogia do Constrangimento</h2><p>Pintura mural. As relações mudam de nome conforme a curadoria escolhida. Toque em uma pessoa para ler a ficha.</p></div>
+  <div class="chips" id="curadorias" role="group" aria-label="Curadoria"></div>
+  <svg class="mapa" id="mapa" viewBox="0 0 800 440" role="img" aria-label="Mapa relacional entre Gueba, Kami, Demo e Mariana"></svg>
+  <p class="ficha" id="ficha" aria-live="polite"></p>
+</section>
+
+<section class="sala paradoxo" id="paradoxo" aria-labelledby="t-par">
+  <div class="cab"><span class="placa-n" aria-hidden="true">4</span><h2 id="t-par">O Paradoxo de Gueba</h2><p>Formulado por Renan Sobral, em analogia livre ao paradoxo de Epicuro. Quatro perguntas gravadas na parede, nenhuma respondida.</p></div>
+  <ol class="perguntas">
+    <li>Se amava Kami a ponto de pedi-la em casamento, por que permaneceu sem reciprocidade equivalente?</li>
+    <li>Se reconhecia a estranheza da proximidade entre Kami e Demo, por que não rompeu?</li>
+    <li>Se sofria, por que voltava aos ambientes de novos constrangimentos?</li>
+    <li>Se recusou a abertura do relacionamento, como permaneceu numa dinâmica tão distante de suas expectativas?</li>
+  </ol>
+  <p><button class="faixa inv" data-faixa="paradoxo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Faixa</button></p>
+  <blockquote class="citacao">Talvez Gueba compreendesse os acontecimentos, mas atribuísse a eles um significado diferente daquele dos observadores externos.</blockquote>
+</section>
+
+<section class="sala escolas" id="escolas" aria-labelledby="t-esc">
+  <div class="cab"><span class="placa-n" aria-hidden="true">5</span><h2 id="t-esc">As Oito Escolas</h2><p>Cada escola interpretativa tem sua tese, seu autor e seus limites. A curadoria avaliou a plausibilidade e o nível de absurdo de cada uma, com rigor duvidoso.</p></div>
+  <div class="salao">
+    <div>
+      <ul class="lista-escolas" id="lista-escolas" role="tablist" aria-label="Escolas interpretativas"></ul>
+      <p class="placar" id="placar">Você visitou 1 de 8 escolas.</p>
+      <button class="faixa inv" data-faixa="escolas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Faixa</button>
+    </div>
+    <div class="escola" id="escola" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sala domesticado" id="domesticado" aria-labelledby="t-dom">
+  <div class="cab"><span class="placa-n" aria-hidden="true">6</span><h2 id="t-dom">Ala do Gueba Domesticado</h2><p>A escola mais desenvolvida do acervo, formulada por Lucas Pessoa, ganhou uma ala inteira.</p></div>
+  <div class="premissa">
+    <div><blockquote class="citacao">Ninguém é tão covarde que o amor não possa inspirá-lo ao heroísmo.</blockquote><cite>Fedro, no Banquete de Platão (179a)</cite></div>
+    <div class="texto-parede"><p>Gueba não precisaria ser incapaz de perceber a situação para permanecer nela; bastaria que os mecanismos que o mantinham ali fossem mais fortes que a disposição de sair.</p><p>A “jaula” é metáfora: <i>restrição internalizada</i>, com a porta destrancada e a chave na mão. Ajuste em cada linha do quadro o peso que você atribui ao mecanismo. A instalação abaixo responde.</p></div>
+  </div>
+  <div class="vitrines-mec" id="mecanismos"></div>
+  <div class="instalacao" id="instalacao">
+    <div class="palco" id="palco"><svg viewBox="0 0 220 240" role="img" aria-label="A jaula: a porta fecha conforme o nível de domesticação"><path d="M110 18v18"/><circle cx="110" cy="13" r="6"/><path d="M50 72Q110 24 170 72"/><path d="M50 72v138h100"/><path d="M65 62v148M80 54v156M95 49v161M110 48v162M125 49v161M140 54v156"/><path d="M40 210h140"/><g id="porta"><path d="M150 110v100M156 110v100M162 110v100M150 110h20v100h-20"/></g><g id="morador" opacity="0"><circle cx="100" cy="150" r="10"/><path d="M100 160v26M100 168l-12 10M100 168l12 10M100 186l-9 22M100 186l9 22"/></g></svg></div>
+    <div>
+      <h3 class="titulo-inst">A Jaula, instalação interativa</h3>
+      <p class="nivel" aria-live="polite"><span id="nivel">0</span><small>%</small></p>
+      <div class="medidor" aria-hidden="true"><i id="medidor"></i></div>
+      <p class="estado" id="estado" aria-live="polite">Porta aberta. Nenhum morador detectado.</p>
+      <div class="acoes"><button class="btn cheio" id="pelado">Entrar pelado na jaula</button><button class="faixa inv" data-faixa="jaula"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Faixa 11</button></div>
+    </div>
+  </div>
+  <table class="modelo" id="modelo"><caption>Modelo integrado</caption><thead><tr><th scope="col">Mecanismo</th><th scope="col">Função hipotética</th><th scope="col">Seu peso</th></tr></thead><tbody></tbody></table>
+</section>
+
+<section class="sala missao" id="missao" aria-labelledby="t-mis">
+  <div class="cab"><span class="placa-n" aria-hidden="true">7</span><h2 id="t-mis">Missão Gueba Livre</h2><p>Do debate surgiu uma finalidade prática. Assine o livro de compromissos.</p></div>
+  <div class="livro">
+    <label><input type="checkbox" class="ms"><span>Levar a gnose até Rian</span></label>
+    <label><input type="checkbox" class="ms"><span>Descobrir o peso de todas as verdades</span></label>
+    <label><input type="checkbox" class="ms"><span>Aceitar que todos podem estar errados: Gueba, Demo, Kami e, principalmente, os pesquisadores</span></label>
+    <p class="res" id="mres" aria-live="polite">Missão: 0% concluída.</p>
+  </div>
+</section>
+
+<section class="sala pesquisa" id="pesquisa" aria-labelledby="t-pes">
+  <div class="cab"><span class="placa-n" aria-hidden="true">8</span><h2 id="t-pes">Pesquisa com o visitante</h2><p>Três perguntas para descobrir qual escola explica você.</p></div>
+  <div class="form-pesquisa" id="quiz" aria-live="polite"></div>
+</section>
+
+<section class="sala fim" id="fim" aria-labelledby="t-fim">
+  <h2 id="t-fim" class="vh">Considerações finais</h2>
+  <p class="pergunta-final">Gueba estava preso na jaula, ou a jaula estava esperando por Gueba?</p>
+  <p class="texto-parede">A Ala do Domesticado permanece como a explicação de maior alcance, pois mostra que permanecer numa situação desfavorável não precisa de um único fator. Mas se Gueba superou os acontecimentos, se afastou do grupo e iniciou um novo relacionamento, talvez a jaula nunca tenha sido definitiva. O caso segue aberto.</p>
+  <p class="epilogo">O homem saiu da história; a história não saiu dos homens. A liberdade não é apenas possuir a chave, mas reconhecer quando chegou o momento de usá-la.</p>
+</section>
+
+<section class="sala reclamacoes" id="reclamacoes" aria-labelledby="t-rec">
+  <div class="cab"><span class="placa-n" aria-hidden="true">9</span><h2 id="t-rec">Livro de reclamações</h2><p>Direito de resposta. Gueba não foi consultado; esta página permanece aberta a manifestações espontâneas do objeto de estudo e dos demais envolvidos.</p></div>
+  <label for="rsp" class="vh">Sua resposta</label>
+  <textarea id="rsp" placeholder="Espaço reservado para a versão do objeto de estudo…"></textarea>
+  <button class="btn" id="rbtn">Registrar no livro</button>
+</section>
+
+<section class="sala glossario" id="glossario" aria-labelledby="t-glo">
+  <div class="cab"><span class="placa-n" aria-hidden="true">10</span><h2 id="t-glo">Glossário</h2><p>Termos técnicos da exposição, para o visitante não se perder.</p></div>
+  <dl class="verbetes">
+    <div><dt>Jaula</dt><dd>Ambiente psicológico e social de permanência; restrição internalizada. Pode estar destrancada.</dd></div>
+    <div><dt>Gnose</dt><dd>Conhecimento necessário para compreender a jaula. Destinatário oficial: Rian.</dd></div>
+    <div><dt>Beta</dt><dd>Termo satírico da dinâmica alfa-beta. Ver “E o que sobra pro beta?”.</dd></div>
+    <div><dt>Alamoana</dt><dd>Condomínio onde ficam o apartamento de Demo e a festa GAME OVER.</dd></div>
+    <div><dt>Capital narrativo</dt><dd>Sofrimento convertido em história para o grupo (Escola do Sugado).</dd></div>
+    <div><dt>Egrégora</dt><dd>Entidade superior que encena lições. Ver Escola da Egrégora.</dd></div>
+    <div><dt>Domesticação</dt><dd>Metáfora para a resposta ao ambiente moldada por experiências repetidas; não é controle literal.</dd></div>
+    <div><dt>Madrugada</dt><dd>Unidade de medida do esforço investigativo. Substâncias psicoativas variam.</dd></div>
+  </dl>
+</section>
+
+<section class="sala arquivo" id="arquivo" aria-labelledby="t-arq">
+  <div class="cab"><span class="placa-n" aria-hidden="true">11</span><h2 id="t-arq">Arquivo e mesa-redonda</h2><p>O registro de acervo guarda cada alteração da exposição. A mesa-redonda guarda o resto.</p></div>
+  <div class="arquivo-grade">
+    <div><h3>Registro de acervo</h3><ul class="registro" id="registro"></ul></div>
+    <div><h3>Mesa-redonda</h3><ul class="mesa" id="mesa"></ul></div>
+  </div>
+</section>
+
+<section class="sala biblioteca" id="catalogo" aria-labelledby="t-cat">
+  <div class="cab"><span class="placa-n" aria-hidden="true">12</span><h2 id="t-cat">Catálogo da exposição</h2><p>A versão técnica, em formato de working paper. Pode ser impressa sozinha.</p></div>
 <section class="paper" id="tecnico" aria-label="Versão técnica">
-<div class="ph"><div class="k">Versão técnica · Working paper n.º 1 · Departamento de Estudos Madrugais</div>
-<h2 class="pt">O Enigma de Gueba: uma investigação sociocomportamental sobre os limites da submissão, a natureza do afeto e a possibilidade de uma jaula voluntária</h2>
-<p class="au">Pessoa, L.¹; Sobral, R.¹; Saymon¹; José Paulo² (relatos de campo)<br><span style="font-size:12px">¹ Congresso filosófico improvisado, aniversário de Lucas. ² Testemunha ocular da festa “GAME OVER”.</span></p></div>
+<div class="ph"><h2 class="pt">O Enigma de Gueba: uma investigação sociocomportamental sobre os limites da submissão, a natureza do afeto e a possibilidade de uma jaula voluntária</h2>
+<p class="au">Pessoa, L.¹; Sobral, R.¹; Saymon¹; José Paulo² (relatos de campo)<br><span>¹ Congresso filosófico improvisado, aniversário de Lucas. ² Testemunha ocular da festa “GAME OVER”.</span></p><div class="k">Versão técnica · Working paper n.º 1 · Departamento de Estudos Madrugais</div></div>
 <div class="ab"><b>Resumo.</b> Investiga-se como um indivíduo pode demonstrar afeto, reconhecer situações potencialmente humilhantes, manifestar desconforto e, ainda assim, permanecer voluntariamente no ambiente que as produz. A partir de um triângulo social formado por Gabriel (“Gueba”), Kamilly (“Kami”) e Demóstenes (“Demo”), organizam-se os fatos, o Paradoxo de Gueba e oito escolas interpretativas. Aprofunda-se a <i>Hipótese do Gueba Domesticado</i>, que descreve a permanência como produto da convergência de sete mecanismos comportamentais, cognitivos e sociais. Conclui-se que o caso permanece aberto.</div>
 <p class="kw"><b>Palavras-chave:</b> domesticação; jaula voluntária; dissonância cognitiva; reforço intermitente; desamparo aprendido; pertencimento; Alamoana.</p>
-<div class="msg" style="margin:0 24px 10px;font-family:'Segoe UI',sans-serif;font-size:13px"><b>Nota de escopo.</b> Trabalho humorístico e especulativo. Os conceitos psicológicos são referências teóricas reais; sua aplicação ao caso é uma construção interpretativa, não um diagnóstico clínico de qualquer pessoa envolvida. Não há evidência de que todos os mecanismos descritos tenham ocorrido.</div>
+<div class="msg"><b>Nota de escopo.</b> Trabalho humorístico e especulativo. Os conceitos psicológicos são referências teóricas reais; sua aplicação ao caso é uma construção interpretativa, não um diagnóstico clínico de qualquer pessoa envolvida. Não há evidência de que todos os mecanismos descritos tenham ocorrido.</div>
 <div class="tb"><button class="btn" id="pall">Expandir todas as seções</button><button class="btn" id="pnone">Recolher</button></div>
 
 <details open><summary>1. Introdução e definição do problema</summary><div>
@@ -141,28 +523,28 @@ body.mono{filter:grayscale(1)}
 <p class="fg">Tabela 1. Escolas interpretativas e seus limites.</p></div></details>
 
 <details><summary>5. Hipótese do Gueba Domesticado</summary><div>
-<p class="sub" style="font-style:italic">“Ninguém é tão covarde que o amor não possa inspirá-lo ao heroísmo.” Fedro, no Banquete de Platão (179a).</p>
-<h4>5.1 Premissa</h4>
+<p class="sub"><i>“Ninguém é tão covarde que o amor não possa inspirá-lo ao heroísmo.” Fedro, no Banquete de Platão (179a).</i></p>
+<h3>5.1 Premissa</h3>
 <p>Gueba não precisaria ser incapaz de perceber a situação para permanecer nela; bastaria que os mecanismos que o mantinham ali superassem sua disposição de abandoná-la. A domesticação não pressupõe ignorância, mas reorganização dos critérios de interpretação, tolerância e resposta. O termo é metáfora: não implica treinamento ou controle literal.</p>
-<h4>5.2 Condicionamento operante (Skinner)</h4>
+<h3>5.2 Condicionamento operante (Skinner)</h3>
 <p>Comportamentos seguidos de consequências positivas tendem a se repetir. Gueba pode ter permanecido não só por Kami, mas pelas recompensas sociais e afetivas de pertencer: grupo, amizade com Demo, convivência. Sair significaria perder também uma parcela da vida social. O reforço não precisa ser constante para sustentar o investimento.</p>
-<h4>5.3 Reforço intermitente e esperança de reversão</h4>
+<h3>5.3 Reforço intermitente e esperança de reversão</h3>
 <p>Recompensas irregulares e imprevisíveis geram comportamentos persistentes. A alternância entre proximidade, afeto, conflito e frustração poderia manter relevante a possibilidade de que a relação voltasse a ser como antes. A pergunta se desloca: <i>o que ainda havia ali que fazia valer a pena?</i> A domesticação, nesse estágio, não elimina o desejo de sair; mantém uma expectativa que adia a saída.</p>
-<h4>5.4 Dissonância cognitiva (Festinger)</h4>
+<h3>5.4 Dissonância cognitiva (Festinger)</h3>
 <p>Crenças em conflito (amar Kami e querer futuro com ela; perceber problemas; preferir monogamia; conviver com quem protagonizava o incompatível) geram desconforto e pressionam a reinterpretar: o inaceitável vira tolerável, inevitável ou “liberdade individual”. Isso não é mentir para si; é processo humano comum.</p>
-<h4>5.5 Normalização progressiva</h4>
+<h3>5.5 Normalização progressiva</h3>
 <p>Visitas, roupas emprestadas, noites no mesmo ambiente, o episódio do avô, a assimetria de gestos, a proposta de abertura e, por fim, o envolvimento entre Kami e Demo vieram em camadas. A adaptação gradual torna a configuração final menos abrupta do que seria se tudo ocorresse de uma vez. Familiaridade não é aceitação consciente nem ausência de sofrimento.</p>
-<h4>5.6 Desamparo aprendido (Seligman)</h4>
+<h3>5.6 Desamparo aprendido (Seligman)</h3>
 <p>Exposição a experiências aversivas percebidas como incontroláveis reduz tentativas de modificá-las, mesmo havendo alternativas. Se o desconforto de Gueba não alterava a dinâmica, ele poderia reduzir tentativas de impor limites. Não se confunde com fraqueza moral, e não há evidência de que tenha ocorrido. Diferença em relação ao reforço intermitente: aqui a permanência decorre da <i>queda</i> da expectativa de mudança, não da esperança de recompensa. Os dois podem coexistir.</p>
-<h4>5.7 Pertencimento, dependência social e medo de exclusão</h4>
+<h3>5.7 Pertencimento, dependência social e medo de exclusão</h3>
 <p>Demo e Kami eram centrais na convivência de Gueba, e Demo era também seu melhor amigo: a situação tinha dimensão dupla, afetiva e social. Concorrem a necessidade de pertencimento, a influência normativa e o medo de exclusão. A escolha percebida talvez não fosse permanecer com Kami ou terminar, mas manter uma estrutura de pertencimento ou ficar isolado dela. A domesticação torna-se fenômeno relacional.</p>
-<h4>5.8 Invalidação e reconstrução dos limites</h4>
+<h3>5.8 Invalidação e reconstrução dos limites</h3>
 <p>Ser repetidamente tratado como exagerado ou inseguro pode levar alguém a desconfiar do próprio juízo, sem intenção manipuladora de ninguém. Na conversa com Mariana, Gueba já tinha interpretação elaborada que reduzia o desconforto à insegurança, sugerindo possível <i>autoinvalidação</i>. A distinção relevante é entre respeitar a liberdade do outro e abandonar os próprios limites: pode-se reconhecer a primeira e ainda decidir que a dinâmica não serve.</p>
-<h4>5.9 A jaula como ambiente de controle</h4>
+<h3>5.9 A jaula como ambiente de controle</h3>
 <p>A jaula representa o ambiente psicológico e social em que o indivíduo permanece apesar de poder, em tese, sair. Distinguem-se <b>restrição externa</b> (forças fora do controle) e <b>restrição internalizada</b> (custos psicológicos, afetivos e sociais percebidos como altos demais). A hipótese trabalha com a segunda: a jaula pode estar destrancada, a chave na mão, a porta à vista, e ainda assim o indivíduo permanece. A domesticação é o processo em que o ambiente deixa de precisar impor barreira externa.</p>
-<h4>5.10 Sugestibilidade (a “hipnose” da Dra. Laís)</h4>
+<h3>5.10 Sugestibilidade (a “hipnose” da Dra. Laís)</h3>
 <p>Extensão satírica; <b>não há evidência de hipnose real</b> ou intervenção deliberada. Em ambientes onde certas explicações são repetidas e valorizadas, o indivíduo as incorpora: desconforto vira insegurança, saída vira exagero, tolerância vira maturidade, ausência de reação vira tranquilidade. Pouco a pouco, a jaula deixa de parecer jaula.</p>
-<h4>5.11 Modelo integrado</h4>
+<h3>5.11 Modelo integrado</h3>
 <table class="w"><tr><th>Mecanismo</th><th>Função hipotética</th></tr>
 <tr><td>Reforço intermitente</td><td>Manter a expectativa de experiências positivas</td></tr>
 <tr><td>Dissonância cognitiva</td><td>Reduzir o conflito entre afeto, crenças e acontecimentos</td></tr>
@@ -173,7 +555,7 @@ body.mono{filter:grayscale(1)}
 <tr><td>Sugestibilidade</td><td>Favorecer a incorporação de interpretações externas</td></tr></table>
 <p class="fg">Tabela 2. Modelo de sete componentes. Não precisam ocorrer simultaneamente.</p>
 <p>A teoria opera em cinco níveis: <b>comportamental</b> (consequências mantêm respostas), <b>cognitivo</b> (interpretação de contradições), <b>emocional</b> (afeto, esperança, frustração), <b>social</b> (pertencimento e medo de exclusão) e <b>simbólico</b> (a jaula como condição de permanência). Pavlov fornece a associação entre estímulos e respostas; Skinner, as consequências; Festinger, o desconforto das crenças contraditórias; Seligman, a perda da expectativa de controle. O modelo explica por que o conselho “saia da situação” é insuficiente: para o observador, a porta está aberta; para quem está dentro, sair custa uma relação, uma amizade, um grupo e uma identidade social.</p>
-<h4>5.12 Conclusão da hipótese</h4>
+<h3>5.12 Conclusão da hipótese</h3>
 <p>A formulação mais interessante: a permanência em situação desconfortável pode ser sustentada por mecanismos psicossociais que tornam a saída progressivamente mais difícil, mesmo quando continua possível. Ironia central: Gueba poderia estar preso não por desconhecer a porta, mas porque o lado de fora exigia abandonar o que ainda tinha valor. Amor, amizade, pertencimento e esperança seriam ao mesmo tempo o que o mantinha e o que dificultava a saída. A domesticação só estaria completa quando ele organizasse sua rotina em função da jaula, defendesse sua permanência e encontrasse conforto onde antes queria sair: a jaula já não precisaria de cadeado, apenas de um morador. No último estágio, a investigação deixa de perguntar por que ele não saiu e passa a perguntar o que ainda faltaria para ele <b>entrar pelado na jaula</b>.</p></div></details>
 
 <details><summary>6. Outras hipóteses (descrição ampliada)</summary><div>
@@ -203,211 +585,186 @@ body.mono{filter:grayscale(1)}
 <ol class="rf"><li>Festinger, L. (1957). <i>A Theory of Cognitive Dissonance</i>. Stanford University Press.</li><li>Pavlov, I. P. (1927). <i>Conditioned Reflexes</i>. Oxford University Press.</li><li>Platão. <i>O Banquete</i>, 179a (fala de Fedro).</li><li>Seligman, M. E. P. (1975). <i>Helplessness: On Depression, Development, and Death</i>. W. H. Freeman.</li><li>Skinner, B. F. (1938). <i>The Behavior of Organisms</i>. Appleton-Century.</li><li>Testemunhos orais, madrugada do aniversário de Lucas. Confiabilidade variável.</li></ol>
 <p class="sub">Documento em atualização. Novas evidências, testemunhos e manifestações espontâneas dos envolvidos poderão ser incorporados às futuras revisões.</p></div></details>
 </section>
-
-<aside class="infobox">
- <h4>Enigma de Gueba</h4>
- <div class="pic" id="pic">🐕‍🦺</div>
- <table>
-  <tr><th>Tipo</th><td>Fenômeno sociocomportamental</td></tr>
-  <tr><th>Protagonista</th><td>Gabriel “Gueba”</td></tr>
-  <tr><th>Envolvidos</th><td>Kamilly (“Kami”), Demóstenes (“Demo”)</td></tr>
-  <tr><th>Origem</th><td>Tinder, 2025</td></tr>
-  <tr><th>Local</th><td>Condomínio Alamoana; Airbnb em São Paulo</td></tr>
-  <tr><th>Escolas</th><td>8 hipóteses</td></tr>
-  <tr><th>Missão</th><td>Gueba Livre</td></tr>
-  <tr><th>Status</th><td id="st">Em aberto <button class="btn" id="stb" style="padding:0 6px;font-size:11px">alternar</button></td></tr>
- </table>
-</aside>
-
-<p>O <b>Enigma de Gueba</b> é o problema sociocomportamental decorrente da aparente contradição entre o afeto de Gabriel (“Gueba”) por Kamilly (“Kami”), situações potencialmente constrangedoras envolvendo Demóstenes (“Demo”) e a permanência de Gueba no ambiente que as produzia<sup class="f" data-t="Formulação do Prólogo do dossiê. A pergunta nunca deveria ter sido feita.">[1]</sup>.</p>
-<p>Alguns enigmas são resolvidos pela ciência, outros pela filosofia e poucos são condenados a ser debatidos por indivíduos embriagados durante madrugadas intermináveis. Este pertence à terceira categoria<sup class="cn" data-t="Fonte: madrugada do aniversário do Lucas. Confiabilidade: variável.">[carece de fontes]</sup>.</p>
-
-<p>O dossiê gira em torno da <span class="gl" data-t="Ambiente psicológico e social em que alguém permanece apesar de poder sair. Pode estar destrancada.">jaula</span>, da <span class="gl" data-t="Conhecimento necessário para compreender a jaula. Destinatário oficial: Rian.">gnose</span>, do <span class="gl" data-t="Na linguagem satírica da dinâmica alfa-beta, quem ficou com a posição secundária.">beta</span> e do <span class="gl" data-t="Condomínio onde ficam o apartamento de Demo e a festa GAME OVER.">Alamoana</span>. Passe o mouse (ou toque) nos termos tracejados.</p>
-<div class="toc"><b>Conteúdo</b><ol>
-<li><a href="#cronologia">Cronologia</a></li><li><a href="#airbnb">O problema do Airbnb</a></li><li><a href="#mapa">Mapa relacional</a></li><li><a href="#paradoxo">O Paradoxo de Gueba</a></li><li><a href="#hipoteses">Principais hipóteses</a></li><li><a href="#domesticado">Hipótese do Gueba Domesticado em detalhe</a></li><li><a href="#missao">A Missão Gueba Livre</a></li><li><a href="#quiz">Teste interativo</a></li><li><a href="#fim">Considerações finais</a></li><li><a href="#contraditorio">Contraditório</a></li><li><a href="#glossario">Glossário</a></li></ol></div>
-
-<h2 id="cronologia">Cronologia</h2>
-<p>Clique em cada marco para expandir. <span class="sub">(Registro em ordem aproximada dos fatos.)</span></p>
-<div class="tl" id="tl"></div>
-<p style="clear:both"></p>
-
-<h2 id="airbnb">O problema do Airbnb</h2>
-<p>A distribuição dos quartos em São Paulo é um dos pontos mais controversos. Não há confirmação de qual configuração ocorreu; escolha a hipótese e veja a cena.</p>
-<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-a="A">Hipótese A: mesmo quarto</button><button role="tab" aria-selected="false" data-a="B">Hipótese B: quartos separados</button></div>
-<div class="panel" id="air"></div>
-
-<h2 id="mapa">Mapa relacional</h2>
-<p>As relações mudam de rótulo conforme a hipótese. Escolha uma e clique nos personagens.</p>
-<p><label>Hipótese: <select id="mapsel" style="padding:4px;background:var(--bg);color:var(--tx);border:1px solid var(--ln)"></select></label></p>
-<div id="map"></div>
-<h2 id="paradoxo">O Paradoxo de Gueba</h2>
-<p>Formulado por Renan Sobral, inspirado livremente no paradoxo de Epicuro. Se Gueba amava Kami a ponto de pedi-la em casamento, por que permaneceu numa situação sem reciprocidade equivalente? Se reconhecia a estranheza, por que não rompeu? Se sofria, por que voltava aos mesmos ambientes? Se recusou a abertura do relacionamento, como permaneceu numa dinâmica tão distante de suas expectativas?</p>
-<div class="quote">Talvez Gueba compreendesse os acontecimentos, mas atribuísse a eles um significado diferente daquele dos observadores externos.</div>
-
-<h2 id="hipoteses">Principais hipóteses</h2>
-<div class="tabs" role="tablist" id="htabs"></div>
-<div class="panel" id="hp"></div>
-
-<h2 id="domesticado">Hipótese do Gueba Domesticado em detalhe</h2>
-<div class="quote">“Ninguém é tão covarde que o amor não possa inspirá-lo ao heroísmo.” — Fedro, no Banquete de Platão (179a)</div>
-<p>Formulada por Lucas Pessoa. Premissa: Gueba não precisaria ser incapaz de perceber a situação para permanecer nela; bastaria que os mecanismos que o mantinham ali fossem mais fortes que a disposição de sair. A “jaula” é metáfora: <i>restrição internalizada</i>, com a porta destrancada e a chave na mão.</p>
-<p>Abra cada mecanismo e ajuste o medidor de “peso hipotético” no caso:</p>
-<div id="mech"></div>
-<h3>Modelo integrado</h3>
-<table class="w" id="mt"><tr><th>Mecanismo</th><th>Função hipotética</th><th>Peso (seu palpite)</th></tr></table>
-<p style="margin-top:10px"><b>Nível de domesticação total:</b> <span id="tot">0</span>%</p>
-<input class="meter" id="meter" type="range" min="0" max="100" value="0" disabled aria-label="Nível de domesticação">
-<div class="cage" id="cage">🔓</div>
-<p class="sub" id="cagetxt">Porta aberta. Nenhum morador detectado.</p>
-<button class="btn" id="nude">🚪 Entrar pelado na jaula</button>
-<div class="msg ok">A domesticação seria completa quando a jaula já não precisasse de cadeado, apenas de um morador. A investigação passa então a perguntar o que ainda faltaria para ele entrar pelado na jaula.</div>
-
-<h2 id="missao">A Missão Gueba Livre</h2>
-<p>Duas diretrizes: <b>(1)</b> levar a gnose até Rian; <b>(2)</b> descobrir o peso de todas as verdades. Marque o progresso:</p>
-<div><label><input type="checkbox" class="ms"> Levar a gnose até Rian</label><br><label><input type="checkbox" class="ms"> Descobrir o peso de todas as verdades</label><br><label><input type="checkbox" class="ms"> Aceitar que todos podem estar errados (inclusive Gueba, Demo, Kami e os pesquisadores)</label></div>
-<p id="mres" class="sub">Missão: 0% concluída.</p>
-
-<h2 id="quiz">Teste: qual hipótese explica você?</h2>
-<div id="qz" class="panel" style="border-top:1px solid var(--ln)"></div>
-
-<h2 id="fim">Considerações finais</h2>
-<p>A Hipótese do Gueba Domesticado permanece como a explicação de maior alcance, pois mostra que permanecer numa situação desfavorável não precisa de um único fator. Mas se Gueba superou os acontecimentos, se afastou do grupo e iniciou um novo relacionamento, talvez a jaula nunca tenha sido definitiva. O caso segue aberto.</p>
-<div class="quote">Gueba estava preso na jaula, ou a jaula estava esperando por Gueba?</div>
-<p><b>Epílogo:</b> o homem saiu da história; a história não saiu dos homens. A liberdade não é apenas possuir a chave, mas reconhecer quando chegou o momento de usá-la. E, caso todas as teorias estejam erradas, talvez a verdadeira missão fosse descobrir até onde ele iria por vontade própria. <b>E em entrar pelado na jaula.</b></p>
-
-<h2 id="contraditorio">Contraditório (direito de resposta)</h2>
-<div class="msg"><b>Gueba não foi consultado.</b> Esta seção permanece aberta a manifestações espontâneas do objeto de estudo e dos demais envolvidos.</div>
-<textarea id="rsp" rows="3" style="width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--ln);padding:8px" placeholder="Espaço reservado para a versão do objeto de estudo…"></textarea>
-<p><button class="btn" id="rbtn">Registrar resposta</button></p>
-<h2 id="glossario">Glossário</h2>
-<dl class="g"><dt>Jaula</dt><dd>Ambiente psicológico e social de permanência; restrição internalizada. Pode estar destrancada.</dd>
-<dt>Gnose</dt><dd>Conhecimento necessário para compreender a jaula. Destinatário oficial: Rian.</dd>
-<dt>Beta</dt><dd>Termo satírico da dinâmica alfa-beta. Ver “E o que sobra pro beta?”.</dd>
-<dt>Capital narrativo</dt><dd>Sofrimento convertido em história para o grupo (Hipótese do Sugado).</dd>
-<dt>Egrégora</dt><dd>Entidade superior que encena lições. Ver Hipótese da Egrégora.</dd>
-<dt>Domesticação</dt><dd>Metáfora para a resposta ao ambiente moldada por experiências repetidas; não é controle literal.</dd>
-<dt>Madrugada</dt><dd>Unidade de medida do esforço investigativo. Substâncias psicoativas variam.</dd></dl>
-<h2 id="historico">Histórico de edições</h2>
-<ul class="hist" id="hist"></ul>
-<h2 id="discussao">Discussão</h2>
-<ul class="talk" id="talk"></ul>
+</section>
 </main>
+
+<footer class="loja" id="loja" aria-labelledby="t-loja">
+  <h2 id="t-loja">Saída pela loja de presentes</h2>
+  <p>Lembranças da exposição. Todos os itens são fictícios e estão esgotados.</p>
+  <ul class="prateleira">
+    <li>Óculos escuros GAME OVER, réplica oficial <span>Esgotado</span></li>
+    <li>Lençol arrumado por Demo, com 3 tweets <span>Esgotado</span></li>
+    <li>Fone de ouvido do quarto ao lado, com Radiohead <span>Esgotado</span></li>
+    <li>Catálogo impresso da exposição <span><button class="btn escuro mini" id="imprimir">Imprimir</button></span></li>
+  </ul>
+  <button class="faixa" data-faixa="loja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Faixa</button>
+  <p class="rodape">Aviso da curadoria: mostra humorística e especulativa. Os conceitos psicológicos são reais; sua aplicação ao caso é uma construção interpretativa, não um diagnóstico clínico de ninguém. Exposição em atualização permanente; novas evidências e manifestações espontâneas dos envolvidos poderão ser incorporadas.</p>
+</footer>
+
+<div class="audio" id="audio" role="status" aria-live="polite">
+  <div class="num" id="anum">01</div>
+  <div><small id="atit">Audioguia</small><p id="atxt"></p><div class="onda"><i></i></div></div>
+  <button id="afecha" aria-label="Fechar audioguia"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 </div>
-<footer>Esta página foi editada pela última vez em 30 de novembro de 2026. O texto está disponível sob a Licença Creative Comuns de Madrugada; pode haver termos adicionais de embriaguez. Documento em atualização.</footer>
-<div class="tip" id="tip"></div><div id="toast"></div>
 
 <script>
+/* =========================================================
+   FOTOS DA CRONOLOGIA
+   Cole o link público de cada foto (ex.: https://usuario.github.io/repo/fotos/match.jpg).
+   Deixe "" para mostrar "Obra em restauração".
+   ========================================================= */
+const FOTOS={match:"",alamoana:"",assimetria:"",mariana:"",abertura:"",pedido:"",viagem:"",gameover:"",depois:""};
+
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const AL=[['Wikigueba','Wikijaula'],['Lucas Pessoa','L. P.'],['Renan Sobral','R. S.'],['José Paulo','J. P.'],['Dra. Laís','Dra. L.'],['Demóstenes','D.'],['Kamilly','K.'],['Gabriel','G.'],['Mariana','M.'],['Saymon','S.'],['Gueba','G.'],['Kami','K.'],['Demo','D.'],['Rian','R.'],['Lucas','L.']];
-const MP=Object.fromEntries(AL),RX=new RegExp('(?<![\\p{L}])('+AL.map(a=>a[0].replace('.','\\.')).join('|')+')(?![\\p{L}])','gu');
-let anon=true;try{anon=localStorage.getItem('an')!=='0'}catch(e){}
-function swap(t){return anon?t.replace(RX,m=>MP[m]):t}
-const TT='Enigma de Gueba – Wikigueba, a enciclopédia da jaula';
-function apply(){document.title=swap(TT);const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.parentNode.nodeName)?2:1});let n;while(n=w.nextNode()){if(n.__o===undefined)n.__o=n.nodeValue;const v=swap(n.__o);if(v!==n.nodeValue)n.nodeValue=v}const bt=anon?'🕶️ Nomes: anônimos':'👤 Nomes: reais';if($('#an').textContent!==bt)$('#an').textContent=bt}
-const toast=m=>{const t=$('#toast');t.textContent=swap(m);t.style.display='block';clearTimeout(t._);t._=setTimeout(()=>t.style.display='none',2200)};
-// tema
-const root=document.documentElement;try{const s=localStorage.getItem('th');if(s)root.dataset.theme=s}catch(e){}
-$('#th').onclick=()=>{const d=root.dataset.theme==='dark'||(!root.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);root.dataset.theme=d?'light':'dark';try{localStorage.setItem('th',root.dataset.theme)}catch(e){}};
-// tooltips
-const tip=$('#tip');document.addEventListener('mouseover',e=>{const t=e.target.closest('[data-t]');if(!t)return;tip.textContent=swap(t.dataset.t);tip.style.display='block'});
-document.addEventListener('mousemove',e=>{tip.style.left=Math.min(e.clientX+14,innerWidth-300)+'px';tip.style.top=e.clientY+16+'px'});
-document.addEventListener('mouseout',e=>{if(e.target.closest('[data-t]'))tip.style.display='none'});
-document.addEventListener('click',e=>{const t=e.target.closest('.cn');if(t)toast('Citação solicitada. O Lucas disse que viu em algum lugar.');const g2=e.target.closest('.gl,sup.f');if(g2)toast(g2.dataset.t);const g=e.target.closest('[data-go]');if(g){e.preventDefault();document.getElementById(g.dataset.go).scrollIntoView({behavior:'smooth'})}});
-// status
-const sts=['Em aberto','Resolvido (mas ninguém aceita)','Disputado','Gueba já saiu, o grupo não'];let si=0;
-$('#stb').onclick=()=>{si=(si+1)%sts.length;const sn=$('#st').firstChild;sn.nodeValue=sts[si]+' ';sn.__o=sn.nodeValue};
-// cronologia
-const TL=[
-['Match no Tinder','Demo conhece Kami e os dois ficam próximos. Depois ele a apresenta ao melhor amigo, Gabriel. O namoro Gueba–Kami é assumido cerca de duas semanas depois.'],
-['O apartamento no Alamoana','Kami frequenta o apartamento de Demo mesmo sem Gueba: dorme lá, bebe com ele e usa roupas dele. Numa ocasião foi achada sozinha na cama com uma garrafa de vodka; noutra, o avô de Demo abriu a porta e a viu nua trocando de roupa.'],
-['Assimetria de afeto','Gueba compôs uma música para Kami, e ela a chamou de “o momento mais boiola” que já viveu. Quando Demo arrumou o lençol dela, ela publicou três tweets elogiando o carinho.'],
-['Conversa com Mariana','Mariana, então com Demo, expressou desconforto. Gueba admitiu a estranheza, mas defendeu a liberdade das pessoas e sugeriu que o incômodo podia ser insegurança. Depois, Demo e Mariana terminaram.'],
-['Proposta de abertura e cogumelos','Kami propôs relacionamento aberto e troca de casais. Gueba recusou, preferindo monogamia. Num encontro com psilocibina, ele viu Kami ficando com o rapaz sugerido.'],
-['O pedido de casamento (maio/2025)','Antes da viagem a São Paulo para o show do System of a Down, Gueba a pediu em casamento. Resposta: ela não conseguia projetar um futuro com ele. Os dois viajaram juntos mesmo assim.'],
-['A viagem','Demo e Kami ficaram pela primeira vez. Gueba presenciou e voltou profundamente desmoralizado.'],
-['O aniversário “GAME OVER”','Demo organizou a festa de Gueba no Alamoana. Beijos, “amor” para lá e para cá, e um par de óculos escuros com a inscrição GAME OVER. Alguém perguntou: “E o que sobra pro beta?”. Silêncio geral.'],
-['Depois','Gueba se afastou, superou, iniciou novo relacionamento e seguiu a vida. O grupo, não.']];
-$('#tl').innerHTML=TL.map((x,i)=>`<button aria-expanded="false" data-i="${i}">${x[0]}</button><div class="d">${x[1]}</div>`).join('');
-$$('#tl button').forEach(b=>b.onclick=()=>{const d=b.nextElementSibling,o=d.classList.toggle('on');b.classList.toggle('on',o);b.setAttribute('aria-expanded',o)});
-// airbnb
-const AIR={A:['Gueba, Demo e Kami no mesmo ambiente. Gueba na posição de testemunha, exposto à proximidade dos dois.','🛏️🛏️🛏️','Dramaturgia: três camas e um silêncio.'],B:['Demo e Kami juntos num quarto; Gueba isolado em outro, possivelmente ouvindo Radiohead enquanto os acontecimentos se desenrolavam ao lado.','🚪🎧🚪','Imagem recorrente do imaginário coletivo.']};
-function air(k){const a=AIR[k];$('#air').innerHTML=`<div class="cage">${a[1]}</div><p>${a[0]}</p><p class="sub">${a[2]} Sem confirmação suficiente: permanece como possibilidade narrativa.</p>`;$$('[data-a]').forEach(b=>b.setAttribute('aria-selected',b.dataset.a===k))}
-$$('[data-a]').forEach(b=>b.onclick=()=>air(b.dataset.a));air('A');
-// hipóteses
-const H=[
-['Brutalizado','🐺','Lucas/Saymon (escola fundadora)',['Gueba perdeu posição de destaque; Demo ocupou o espaço que era dele. Usa, de forma satírica, a linguagem da dinâmica alfa-beta. Não é violência física, mas redução simbólica de influência. Evidências: o aniversário, os óculos GAME OVER, o comentário sobre o beta. Limite: não explica por que ele ficou.'],4,2],
-['Domesticado','🐕','Lucas Pessoa',['A mais abrangente. Permanência sustentada por condicionamento, dissonância cognitiva, normalização, desamparo, pertencimento, invalidação e sugestibilidade. Ver seção própria abaixo. A jaula não precisa de cadeado.'],5,3],
-['Sodomizado','🎭','Renan Sobral',['Reinterpreta a tolerância como satisfação não convencional (referência satírica ao fetiche cuckold). Sem evidência conclusiva, e a recusa explícita da abertura do relacionamento pesa contra. Mérito: questiona se o observador está lendo sofrimento onde há outro significado subjetivo.'],1,5],
-['Egrégora','🧘','Tradição metafísica do grupo',['Gueba seria entidade de compreensão superior; tudo teria sido encenação pedagógica. Rejeição como instrumento, desapego como lição. Ele não foi derrotado, apenas estava acima da necessidade de vencer. Não verificável.'],2,4],
-['Sugado','🧛','Escola estratégica',['Gueba teria compreendido tudo e participado conscientemente, convertendo sofrimento em capital narrativo. O verdadeiro beneficiário seria ele. E se Gueba não foi sugado, mas sugou da situação todo o conteúdo possível?'],2,5],
-['Pobre Criatura','🕯️','Ala espiritual',['Gueba paga algum pecado de vida passada. Pedido recusado, viagem, quartos e aniversário seriam etapas de purificação. Hipótese de natureza quase religiosa e tragicômica.'],1,4],
-['Não Pessoa','🤖','Escola radical',['Gueba seria casca vazia, NPC que cumpre funções sociais sem a reação esperada. Sem fundamento científico; representa o limite da capacidade explicativa das demais hipóteses.'],1,5],
-['Grupo Obcecado','🔬','Autocrítica coletiva',['Gueba seguiu em frente; o grupo, não. O verdadeiro enigma seria por que adultos passam madrugadas analisando a jaula alheia. Os pesquisadores seriam os verdadeiros domesticados: presos ao caso, sem cadeado, só com um morador. Serve também como autocrítica metodológica.'],4,3]];
-const SL=['brutalizado','domesticado','sodomizado','egregora','sugado','pobre-criatura','nao-pessoa','grupo-obcecado'];const seen=new Set();
-$('#htabs').innerHTML=H.map((h,i)=>`<button role="tab" aria-selected="false" data-h="${i}">${h[1]} ${h[0]}</button>`).join('');
-function hyp(i){const h=H[i];seen.add(i);$('#score').textContent=seen.size+' de 8 hipóteses visitadas'+(seen.size===8?' 🏆':'');
-$('#hp').innerHTML=`<h3 style="margin-top:0">Hipótese do Gueba ${h[0]}</h3><p>${h[3][0]}</p><div class="rate"><span>Atribuição: ${h[2]}</span><span>Plausibilidade <span class="bar"><i style="width:${h[4]*20}%"></i></span></span><span>Nível de absurdo <span class="bar"><i style="width:${h[5]*20}%;background:var(--red)"></i></span></span></div><p><button class="btn" id="cp">🔗 Copiar link desta hipótese</button></p>`;$('#cp').onclick=()=>{const u=location.href.split('#')[0]+'#hip-'+SL[i];try{navigator.clipboard.writeText(u).then(()=>toast('Link copiado.'),()=>prompt('Copie o link:',u))}catch(e){prompt('Copie o link:',u)}};if(window.GR)graph(i);
-$$('[data-h]').forEach(b=>b.setAttribute('aria-selected',+b.dataset.h===i));$('#pic').textContent=h[1]}
-$$('[data-h]').forEach(b=>b.onclick=()=>{const i=+b.dataset.h;hyp(i);try{history.replaceState(null,'','#hip-'+SL[i])}catch(e){}});hyp(0);seen.clear();$('#score').textContent='0 de 8 hipóteses visitadas';
-$('#rnd').onclick=()=>{const i=Math.floor(Math.random()*8);hyp(i);$('#hipoteses').scrollIntoView({behavior:'smooth'});toast('Sorteada: Gueba '+H[i][0])};
-// mecanismos
-const M=[
-['Reforço intermitente','B. F. Skinner','Recompensas irregulares mantêm o comportamento. A esperança de reversão adia a saída. Pergunta: o que ainda havia ali que fazia valer a pena?','Manter a expectativa de experiências positivas'],
-['Dissonância cognitiva','Leon Festinger','Amar, ver problemas e preferir monogamia gera conflito; o indivíduo reinterpreta o inaceitável como tolerável ou liberdade alheia. Não é mentir para si: é humano.','Reduzir o conflito entre afeto, crenças e fatos'],
-['Normalização progressiva','Psicologia social','Episódios sucessivos, um por vez: o extraordinário deixa de parecer extraordinário quando chega aos poucos.','Tornar o extraordinário familiar'],
-['Desamparo aprendido','Martin Seligman','Se manifestar desconforto não altera nada, tentar parece inútil. Não é fraqueza nem falta de coragem, e não há evidência de que tenha ocorrido.','Reduzir a expectativa de que reagir adianta'],
-['Pertencimento e medo de exclusão','Psicologia social','Demo e Kami eram o centro da vida social dele. Sair custa uma pessoa, um melhor amigo, um grupo e uma identidade.','Elevar o custo social da ruptura'],
-['Invalidação e autoinvalidação','Psicologia clínica','Ser tratado como exagerado ou inseguro leva a desconfiar do próprio juízo. Distinguir liberdade do outro de abandono dos próprios limites.','Enfraquecer a confiança nos próprios limites'],
-['Sugestibilidade (a “hipnose” da Dra. Laís)','Satírico','Sem hipnose real. Interpretações repetidas e valorizadas são incorporadas: desconforto vira insegurança, saída vira exagero, tolerância vira maturidade.','Favorecer a incorporação de interpretações externas']];
-const w=M.map(()=>0);
-$('#mech').innerHTML=M.map((m,i)=>`<details><summary>${m[0]}</summary><div><p><i>${m[1]}.</i> ${m[2]}</p><label>Peso no caso: <input type="range" min="0" max="10" value="0" data-w="${i}"> <b id="wv${i}">0</b>/10</label></div></details>`).join('');
-M.forEach((m,i)=>$('#mt').insertAdjacentHTML('beforeend',`<tr><td>${m[0]}</td><td>${m[3]}</td><td id="wt${i}">0/10</td></tr>`));
-const stages=[[0,'🔓','Porta aberta. Nenhum morador detectado.'],[20,'🚪','Porta encostada. Ele olha pra ela às vezes.'],[40,'🐕','Visitas frequentes à jaula.'],[60,'🛏️','Já tem cama e travesseiro lá dentro.'],[80,'🏠','Mudança concluída. Defende a jaula.'],[95,'🥷🔒','Estágio final: sem cadeado, só um morador. Falta entrar pelado.']];
-$$('[data-w]').forEach(r=>r.oninput=()=>{const i=+r.dataset.w;w[i]=+r.value;$('#wv'+i).textContent=r.value;$('#wt'+i).textContent=r.value+'/10';
-const p=Math.round(w.reduce((a,b)=>a+b)/70*100);$('#tot').textContent=p;$('#meter').value=p;const s=[...stages].reverse().find(x=>p>=x[0]);$('#cage').textContent=s[1];$('#cagetxt').textContent=s[2]});
-// missão
-$$('.ms').forEach(c=>c.onchange=()=>{const n=$$('.ms:checked').length;$('#mres').textContent='Missão: '+Math.round(n/3*100)+'% concluída.'+(n===3?' Gueba Livre. (Gueba já estava livre, mas tudo bem.)':'')});
-// quiz
-const Q=[['Diante de uma situação absurda, você…',['Analisa com Skinner','Acha que é lição de vida','Rende história pro grupo','Finge que não viu','Analisa a vida dos outros']],
-['Sua maior força é…',['Esperança infinita','Desapego','Estratégia','Ausência de reação','Memória para detalhes alheios']],
-['Na madrugada, você…',['Formula teorias','Medita','Anota tudo pra contar depois','Só observa, vazio','Debate o caso de novo até as 5h']]];
-const R=[1,3,4,6,7];let qa=[];
-function qz(){const i=qa.length,b=$('#qz');if(i>=Q.length){const c=[0,0,0,0,0];qa.forEach(a=>c[a]++);const m=c.indexOf(Math.max(...c)),h=R[m];b.innerHTML=`<h3 style="margin-top:0">Resultado: Gueba ${H[h][0]} ${H[h][1]}</h3><p>${H[h][3][0]}</p><button class="btn" id="rs">Refazer</button>`;$('#rs').onclick=()=>{qa=[];qz()};return}
-b.innerHTML=`<p><b>${i+1}/${Q.length}.</b> ${Q[i][0]}</p>`+Q[i][1].map((o,j)=>`<button class="btn" style="display:block;margin:4px 0" data-o="${j}">${o}</button>`).join('');
-$$('[data-o]',b).forEach(x=>x.onclick=()=>{qa.push(+x.dataset.o);qz()})}qz();
-// histórico e discussão
-const HS=[['30 nov 2026','Lucas Pessoa','Adiciona seção sobre a jaula. “agora vai”'],['29 nov 2026','Saymon','Reverte edição do Renan. “isso aqui é ciência”'],['28 nov 2026','Renan Sobral','Cria Hipótese do Gueba Sodomizado'],['27 nov 2026','José Paulo','Corrige relato da festa (era pior)'],['26 nov 2026','Mariana','Adiciona fonte: “eu avisei”']];
-$('#hist').innerHTML=HS.map(h=>`<li>${h[0]} · <a href="#">${h[1]}</a> <span class="m">(${h[2]})</span></li>`).join('');
-$('#talk').innerHTML=`<li><b>Saymon:</b> a seção do Airbnb precisa de fonte.<ul class="r"><li><b>Lucas:</b> a fonte é a nossa imaginação.</li><li><b>Renan:</b> imaginação não é fonte confiável. Ainda assim, apoio.</li></ul></li><li><b>José Paulo:</b> proponho fundir Egrégora e Pobre Criatura.<ul class="r"><li><b>Saymon:</b> discordo. Egrégora é superior.</li></ul></li><li><b>Anônimo:</b> o Gueba sabe que existe essa página?<ul class="r"><li><b>Lucas:</b> a história saiu dos homens, mas ele saiu da história. Nunca saberemos.</li></ul></li>`;
-const pd=()=>$$('#tecnico details');$('#pall').onclick=()=>pd().forEach(d=>d.open=true);$('#pnone').onclick=()=>pd().forEach(d=>d.open=false);
-document.addEventListener('click',e=>{const a=e.target.closest('a[href="#tecnico"]');if(a)$('#tecnico details').open=true});
-var GR=0;
+const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* audioguia */
+const AUDIO={};let faixa=1;
+const au=$('#audio');
+function tocar(chave){const a=AUDIO[chave];if(!a)return;au.classList.remove('on');void au.offsetWidth;$('#anum').textContent=String(a[0]).padStart(2,'0');$('#atit').textContent='Audioguia · faixa '+String(a[0]).padStart(2,'0');$('#atxt').textContent=a[1];au.classList.add('on')}
+function aviso(txt){au.classList.remove('on');void au.offsetWidth;$('#anum').textContent='i';$('#atit').textContent='Aviso da curadoria';$('#atxt').textContent=txt;au.classList.add('on')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-faixa]');if(b)tocar(b.dataset.faixa)});
+$('#afecha').onclick=()=>au.classList.remove('on');
+addEventListener('keydown',e=>{if(e.key==='Escape'){au.classList.remove('on');$('#planta').open=false}});
+AUDIO.entrada=[faixa++,'Bem-vindo. Você está diante da peça central. Repare: a porta está aberta. A pergunta que move esta exposição não é como ele entrou, mas por que não saiu.'];
+
+/* planta: fecha ao escolher sala ou clicar fora */
+$('#planta').addEventListener('click',e=>{if(e.target.closest('a'))$('#planta').open=false});
+document.addEventListener('click',e=>{if(!e.target.closest('#planta'))$('#planta').open=false});
+
+/* 1. cronologia */
+const OBRAS=[
+ ['match','O match','Fotografia de tela de celular, 2025','Demo conhece Kami pelo Tinder e os dois ficam próximos. Ele a apresenta ao melhor amigo, Gabriel. O namoro Gueba–Kami é assumido cerca de duas semanas depois.','var(--azul)'],
+ ['alamoana','O apartamento no Alamoana','Vodka sobre lençol, 2025','Kami frequenta o apartamento de Demo mesmo sem Gueba: dorme lá, bebe com ele e usa as roupas dele. Numa ocasião foi achada sozinha na cama com uma garrafa de vodka; noutra, o avô de Demo abriu a porta e a viu nua trocando de roupa.','var(--sangue)'],
+ ['assimetria','Assimetria de afeto','Díptico: uma música e um lençol','Gueba compôs uma música para Kami, e ela a chamou de “o momento mais boiola” que já viveu. Quando Demo arrumou o lençol dela, ela publicou três tweets elogiando o carinho.','var(--verde2)'],
+ ['mariana','A conversa com Mariana','Depoimento oral, 2025','Mariana, então com Demo, expressou desconforto. Gueba admitiu a estranheza, mas defendeu a liberdade das pessoas e sugeriu que o incômodo podia ser insegurança. Depois, Demo e Mariana terminaram.','var(--azul)'],
+ ['abertura','Proposta de abertura','Instalação com cogumelos','Kami propôs relacionamento aberto e troca de casais. Gueba recusou, preferindo monogamia. Num encontro com psilocibina, ele viu Kami ficando com o rapaz sugerido.','var(--ocre)'],
+ ['pedido','O pedido de casamento','Maio de 2025','Antes da viagem a São Paulo para o show do System of a Down, Gueba a pediu em casamento. Resposta: ela não conseguia projetar um futuro com ele. Os dois viajaram juntos mesmo assim.','var(--sangue)'],
+ ['viagem','A viagem','São Paulo, maio de 2025','Demo e Kami ficaram pela primeira vez. Gueba presenciou e voltou profundamente desmoralizado. Para a distribuição dos quartos, ver a Sala 2.','var(--musgo)'],
+ ['gameover','O aniversário GAME OVER','Óculos escuros, festa de aniversário','Demo organizou a festa de Gueba no Alamoana. Beijos, “amor” para lá e para cá, e um par de óculos escuros com a inscrição GAME OVER. Alguém perguntou: “E o que sobra pro beta?”. Silêncio geral.','spot'],
+ ['depois','Depois','Obra em processo','Gueba se afastou, superou, iniciou novo relacionamento e seguiu a vida. O grupo, não.','var(--azul)']];
+const RESTAURO='<div class="restauro"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v10M20 26l12-10 12 10"/><rect x="10" y="26" width="44" height="32"/><path d="M10 50l14-12 10 8 8-6 12 10"/></svg><b>Obra em restauração</b>Envie a foto para a curadoria.</div>';
+$('#corredor').innerHTML=OBRAS.map((o,i)=>{AUDIO[o[0]]=[faixa++,o[3]];return `<article class="parede${o[4]==='spot'?' spot':''}" style="--cor:${o[4]}" aria-label="Sala ${i+1}: ${o[1]}">
+<span class="numsala">Obra ${i+1} de 9</span>
+<div class="moldura preta"><div class="passe"><div class="tela">${FOTOS[o[0]]?`<img src="${FOTOS[o[0]]}" alt="${o[1]}" loading="lazy">`:RESTAURO}</div></div></div>
+<div class="etiqueta"><h3>${o[1]}</h3><div class="tec">${o[2]}</div><p>${o[3]}</p><button class="faixa" data-faixa="${o[0]}">${PLAY}Faixa ${String(AUDIO[o[0]][0]).padStart(2,'0')}</button></div></article>`}).join('');
+const passo=d=>{const c=$('#corredor');c.scrollBy({left:d*c.querySelector('.parede').offsetWidth,behavior:calmo?'auto':'smooth'})};
+$('#volta').onclick=()=>passo(-1);$('#avanca').onclick=()=>passo(1);
+$('#corredor').addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();passo(1)}if(e.key==='ArrowLeft'){e.preventDefault();passo(-1)}});
+
+/* 2. airbnb */
+$$('[data-air]').forEach(b=>b.onclick=()=>$$('[data-air]').forEach(x=>x.setAttribute('aria-pressed',x===b)));
+
+/* 3. genealogia */
+const ESC=['Brutalizado','Domesticado','Sodomizado','Egrégora','Sugado','Pobre Criatura','Não Pessoa','Grupo Obcecado'];
 const LB=[["namoro rebaixado","amor","amigo deslocado","ex"],["esperança","vodka e lençol","melhor amigo","ex"],["tolerância?","ficaram","plateia?","ex"],["desapego","lição","impermanência","lição"],["roteiro","personagem","coautor","figurante"],["pecado","purificação","dívida","karma"],["sem reação","—","sem reação","—"],["objeto de estudo","assunto","assunto","nota de rodapé"]];
-const ND={G:[90,210,'Gueba','🐕'],K:[300,50,'Kami','💃'],D:[510,210,'Demo','😎'],M:[300,270,'Mariana','🙋‍♀️'],R:[60,70,'Grupo','🔬']};
-const FACT={G:'Pediu em casamento e ouviu “não”.',K:'Recusou o pedido e a monogamia.',D:'Melhor amigo e dono do apartamento no Alamoana.',M:'Procurou Gueba e depois terminou com Demo.',R:'Passou madrugadas analisando o caso.'};
-function graph(i){const l=LB[i],E=[['G','K',l[0]],['K','D',l[1]],['G','D',l[2]],['D','M',l[3]]];if(i===7)E.push(['R','G','obcecado']);
-let v='<svg viewBox="0 0 600 320" role="img" aria-label="Mapa relacional" style="width:100%;max-width:640px;display:block;margin:auto">';
-E.forEach(e=>{const a=ND[e[0]],b=ND[e[1]];v+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="var(--lk)" stroke-width="2" stroke-dasharray="${i===6?'4 4':'0'}"/><text x="${(a[0]+b[0])/2}" y="${(a[1]+b[1])/2}" text-anchor="middle" font-size="12" fill="var(--tx)" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">${e[2]}</text>`});
-Object.keys(ND).forEach(k=>{const n=ND[k];v+=`<g data-n="${k}" style="cursor:pointer;opacity:${k==='R'&&i!==7?.25:1}"><circle cx="${n[0]}" cy="${n[1]}" r="26" fill="var(--box)" stroke="var(--lk)" stroke-width="2"/><text x="${n[0]}" y="${n[1]+8}" text-anchor="middle" font-size="24">${n[3]}</text><text x="${n[0]}" y="${n[1]+46}" text-anchor="middle" font-size="13" font-weight="600" fill="var(--tx)">${n[2]}</text></g>`});
-$('#map').innerHTML=v+'</svg>';$$('[data-n]').forEach(g=>g.onclick=()=>toast(FACT[g.dataset.n]));$('#mapsel').value=i}
-$('#mapsel').innerHTML=H.map((h,i)=>`<option value="${i}">${h[0]}</option>`).join('');$('#mapsel').onchange=e=>graph(+e.target.value);
-GR=1;graph(0);
-function go(){if(location.hash==='#tecnico')$('#tecnico details').open=true;const m=location.hash.match(/^#hip-(.+)$/);if(m){const i=SL.indexOf(m[1]);if(i>=0){hyp(i);$('#hipoteses').scrollIntoView()}}}
-addEventListener('hashchange',go);go();
-// extras
-$('#nude').onclick=()=>{$('#meter').value=100;$('#tot').textContent=100;const c=$('#cage');c.textContent='🐕🚪🙈';c.classList.add('shake');setTimeout(()=>c.classList.remove('shake'),1300);$('#cagetxt').textContent='Ele entrou. Pelado. A jaula agora tem um morador.';toast('Estágio final alcançado.')};
-$('#cage').onclick=()=>toast('Não mexa na jaula.');
-$('#rbtn').onclick=()=>{$('#rsp').value='';toast('Resposta arquivada em “Documento em atualização”. Prazo de análise: 30 madrugadas.')};
-const DC=['Aceito com correções madrugais','Rejeitado, mas com carinho','Aceito, desde que o Gueba concorde','Enviado a outra madrugada'];$('#dec').onclick=()=>{$('#decv').textContent=DC[Math.floor(Math.random()*DC.length)]};
-let lc=0;$('.logo').onclick=()=>{if(++lc>=5){lc=0;document.body.classList.toggle('mono');toast('Modo Radiohead: Gueba está no quarto ao lado.')}};
-let kb='';addEventListener('keydown',e=>{if(/input|textarea|select/i.test(e.target.tagName))return;kb=(kb+e.key).slice(-5).toLowerCase();if(kb==='jaula'){$('#meter').value=100;$('#tot').textContent=100;$('#cage').textContent='🔒🐕';toast('Código secreto: a jaula não precisa de cadeado.')}});
-$('#an').onclick=()=>{anon=!anon;try{localStorage.setItem('an',anon?'1':'0')}catch(e){}$$('*').forEach(()=>0);const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())if(n.__o!==undefined)n.nodeValue=n.__o;apply()};
-$('#pr').onclick=()=>{$$('details').forEach(d=>d.open=true);document.body.classList.add('op');print()};
-addEventListener('afterprint',()=>document.body.classList.remove('op'));addEventListener('beforeprint',()=>$$('#tecnico details').forEach(d=>d.open=true));
-apply();new MutationObserver(()=>{clearTimeout(apply._t);apply._t=setTimeout(apply,30)}).observe(document.body,{childList:true,subtree:true});
-// busca
-$('#q').oninput=e=>{const v=e.target.value.toLowerCase().trim();if(!v)return;const hs=$$('h2,h3,summary,.tabs button').find(x=>x.textContent.toLowerCase().includes(v));if(hs){hs.scrollIntoView({behavior:'smooth',block:'center'})}};
-$('#q').onkeydown=e=>{if(e.key==='Enter'&&!$$('h2,h3,summary,.tabs button').some(x=>x.textContent.toLowerCase().includes(e.target.value.toLowerCase())))toast('Não há resultados. Você quis dizer “jaula”?')};
+const PL={G:[150,300],K:[400,90],D:[650,300],M:[400,380],R:[110,80]},PV={G:[78,300],K:[200,70],D:[322,300],M:[230,520],R:[78,500]};
+const P={G:[0,0,'Gueba','o protagonista'],K:[0,0,'Kami','não projetou futuro'],D:[0,0,'Demo','melhor amigo, anfitrião'],M:[0,0,'Mariana','avisou'],R:[0,0,'Grupo','os pesquisadores']};
+const estreito=matchMedia('(max-width: 600px)');let curAtual=1;
+const FICHA={G:'Gueba. Pediu em casamento e ouviu “não”. Viajou mesmo assim.',K:'Kami. Recusou o pedido e a monogamia. Elogiou um lençol três vezes.',D:'Demo. Melhor amigo de Gueba e dono do apartamento no Alamoana.',M:'Mariana. Procurou Gueba para conversar. Depois terminou com Demo.',R:'O grupo. Passou madrugadas analisando o caso. Ainda passa.'};
+/* celular: linhas retas que param na borda dos nós, nomes dentro dos nós, rótulos ao lado da linha */
+function mapaVertical(c,E){const W=$('#mapa').clientWidth||350,r=38,POS={K:[W/2,60],G:[42,320],D:[W-42,320],M:[W/2+20,570],R:[42,570]};Object.keys(P).forEach(q=>{P[q][0]=POS[q][0];P[q][1]=POS[q][1]});$('#mapa').setAttribute('viewBox',`0 0 ${W} 620`);let s='';
+ E.forEach(([a,b,t])=>{const A=P[a],B=P[b],dx=B[0]-A[0],dy=B[1]-A[1],n=Math.hypot(dx,dy),ux=dx/n,uy=dy/n,mx=(A[0]+B[0])/2,my=(A[1]+B[1])/2;let ang=Math.atan2(dy,dx)*180/Math.PI;if(ang>90)ang-=180;if(ang<-90)ang+=180;
+  s+=`<line class="ln" x1="${A[0]+ux*r}" y1="${A[1]+uy*r}" x2="${B[0]-ux*r}" y2="${B[1]-uy*r}" ${c===6?'stroke-dasharray="4 6"':''}/><text class="rot" transform="translate(${mx} ${my}) rotate(${ang.toFixed(1)})" x="0" y="-9" text-anchor="middle" font-size="13.5">${t}</text>`});
+ Object.entries(P).forEach(([k,p])=>{if(k==='R'&&c!==7)return;s+=`<g data-p="${k}" tabindex="0" role="button" aria-label="${p[2]}, ${p[3]}: ler ficha"><circle cx="${p[0]}" cy="${p[1]}" r="${r}"/><text class="nome nome-v" x="${p[0]}" y="${p[1]+4}" text-anchor="middle">${p[2]}</text></g>`});
+ $('#mapa').innerHTML=s;$$('#curadorias button').forEach((b,i)=>b.setAttribute('aria-pressed',i===c));$('#ficha').textContent='Curadoria '+ESC[c]+'. Toque em uma pessoa para ler a ficha.'}
+function mapa(c){curAtual=c;const L=estreito.matches?PV:PL;Object.keys(P).forEach(k=>{P[k][0]=L[k][0];P[k][1]=L[k][1]});$('#mapa').setAttribute('viewBox',estreito.matches?'0 0 400 580':'0 0 800 440');const l=LB[c],E=[['G','K',l[0]],['K','D',l[1]],['G','D',l[2]],['D','M',l[3]]];if(c===7)E.push(['R','G','obcecado']);let s='';
+ if(estreito.matches){mapaVertical(c,E);return}
+ E.forEach(([a,b,t])=>{const A=P[a],B=P[b],mx=(A[0]+B[0])/2,my=(A[1]+B[1])/2-(a==='G'&&b==='D'?70:0);s+=`<path class="ln" d="M${A[0]} ${A[1]}Q${mx} ${my-20} ${B[0]} ${B[1]}" ${c===6?'stroke-dasharray="4 6"':''}/><text class="rot" x="${mx}" y="${my-12}" text-anchor="middle">${t}</text>`});
+ Object.entries(P).forEach(([k,p])=>{if(k==='R'&&c!==7)return;s+=`<g data-p="${k}" tabindex="0" role="button" aria-label="${p[2]}: ler ficha"><circle cx="${p[0]}" cy="${p[1]}" r="30"/><text class="ini" x="${p[0]}" y="${p[1]+8}" text-anchor="middle">${p[2][0]}</text><text class="nome" x="${p[0]}" y="${p[1]+56}" text-anchor="middle">${p[2]}</text><text class="papel" x="${p[0]}" y="${p[1]+74}" text-anchor="middle">${p[3]}</text></g>`});
+ $('#mapa').innerHTML=s;$$('#curadorias button').forEach((b,i)=>b.setAttribute('aria-pressed',i===c));$('#ficha').textContent='Curadoria '+ESC[c]+'. Toque em uma pessoa para ler a ficha.'}
+$('#curadorias').innerHTML=ESC.map((c,i)=>`<button data-c="${i}">${c}</button>`).join('');
+$('#curadorias').onclick=e=>{const b=e.target.closest('[data-c]');if(b)mapa(+b.dataset.c)};
+const leFicha=e=>{const g=e.target.closest('[data-p]');if(g)$('#ficha').textContent=FICHA[g.dataset.p]};
+$('#mapa').addEventListener('click',leFicha);$('#mapa').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();leFicha(e)}});
+mapa(1);estreito.addEventListener('change',()=>mapa(curAtual));let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(estreito.matches)mapa(curAtual)},150)});
+
+/* 5. escolas */
+const H=[
+ ['brutalizado','Brutalizado','Lucas e Saymon, escola fundadora','Gueba perdeu posição de destaque; Demo ocupou o espaço que era dele. Usa, de forma satírica, a linguagem da dinâmica alfa-beta. Não é violência física, mas redução simbólica de influência. Evidências: o aniversário, os óculos GAME OVER, o comentário sobre o beta.','Não explica por que ele ficou.',4,2],
+ ['domesticado','Domesticado','Lucas Pessoa','A mais abrangente. Permanência sustentada por condicionamento, dissonância cognitiva, normalização, desamparo, pertencimento, invalidação e sugestibilidade. Ganhou ala própria nesta exposição. A jaula não precisa de cadeado.','Sem evidência de que todos os mecanismos ocorreram.',5,3],
+ ['sodomizado','Sodomizado','Renan Sobral','Reinterpreta a tolerância como satisfação não convencional, em referência satírica ao fetiche cuckold. Mérito: questiona se o observador está lendo sofrimento onde há outro significado subjetivo.','Sem evidência; a recusa explícita da abertura pesa contra.',1,5],
+ ['egregora','Egrégora','Tradição metafísica do grupo','Gueba seria entidade de compreensão superior; tudo teria sido encenação pedagógica. Rejeição como instrumento, desapego como lição. Não foi derrotado: estava acima da necessidade de vencer.','Não verificável.',2,4],
+ ['sugado','Sugado','Escola estratégica','Gueba teria compreendido tudo e participado conscientemente, convertendo sofrimento em capital narrativo. E se ele não foi sugado, mas sugou da situação todo o conteúdo possível?','Intenção não demonstrada.',2,5],
+ ['pobre-criatura','Pobre Criatura','Ala espiritual','Gueba paga algum pecado de vida passada. Pedido recusado, viagem, quartos e aniversário seriam etapas de purificação. Hipótese quase religiosa e tragicômica.','Não científica.',1,4],
+ ['nao-pessoa','Não Pessoa','Escola radical','Gueba seria casca vazia, NPC que cumpre funções sociais sem a reação esperada. Representa o limite da capacidade explicativa das demais escolas.','Limite explicativo do próprio modelo.',1,5],
+ ['grupo-obcecado','Grupo Obcecado','Autocrítica coletiva','Gueba seguiu em frente; o grupo, não. O verdadeiro enigma seria por que adultos passam madrugadas analisando a jaula alheia. Os pesquisadores seriam os verdadeiros domesticados.','Os autores são parte interessada.',4,3]];
+const vistas=new Set();
+const escala=(n,cls)=>`<div class="escala ${cls}" aria-hidden="true">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</div>`;
+$('#lista-escolas').innerHTML=H.map((h,i)=>`<li role="presentation"><button role="tab" id="tab-${h[0]}" aria-controls="escola" aria-selected="false" data-h="${i}">${h[1]}<span class="v" aria-hidden="true"></span></button></li>`).join('');
+function escola(i,anim){const h=H[i];vistas.add(i);
+ $('#escola').innerHTML=`<div><h3>Gueba ${h[1]}</h3><p class="atrib">${h[2]}</p><p class="tese">${h[3]}</p><div class="acoes"><button class="btn" id="cp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>Copiar link</button><button class="btn" id="sorteio"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>Escola aleatória</button></div></div>
+ <aside class="ficha-tec"><dl><div><dt>Plausibilidade</dt><dd>${escala(h[5],'')}<span class="vh">${h[5]} de 5</span></dd></div><div><dt>Nível de absurdo</dt><dd>${escala(h[6],'abs')}<span class="vh">${h[6]} de 5</span></dd></div><div><dt>Limitação</dt><dd>${h[4]}</dd></div></dl></aside>`;
+ if(anim&&!calmo){const e=$('#escola');e.classList.remove('troca');void e.offsetWidth;e.classList.add('troca')}
+ $$('#lista-escolas button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.classList.toggle('visto',vistas.has(j))});
+ $('#placar').textContent=`Você visitou ${vistas.size} de 8 escolas.`+(vistas.size===8?' Diploma de pesquisador obcecado concedido.':'');
+ $('#cp').onclick=()=>{const u=location.href.split('#')[0]+'#escola-'+h[0];const ok=()=>aviso('Link copiado. Compartilhe com moderação.');try{navigator.clipboard.writeText(u).then(ok,()=>prompt('Copie o link:',u))}catch(e){prompt('Copie o link:',u)}};
+ $('#sorteio').onclick=()=>{let j;do{j=Math.random()*8|0}while(j===i);escola(j,true)}}
+$('#lista-escolas').onclick=e=>{const b=e.target.closest('[data-h]');if(b)escola(+b.dataset.h,true)};
+$('#lista-escolas').addEventListener('keydown',e=>{const b=e.target.closest('[data-h]');if(!b)return;const i=+b.dataset.h,d=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();const n=(i+d+8)%8;escola(n,true);$$('#lista-escolas button')[n].focus()}});
+escola(0);
+
+/* 6. domesticado */
+const M=[
+ ['Reforço intermitente','B. F. Skinner','Recompensas irregulares mantêm o comportamento. A esperança de reversão adia a saída. Pergunta: o que ainda havia ali que fazia valer a pena?','Manter a expectativa de experiências positivas'],
+ ['Dissonância cognitiva','Leon Festinger','Amar, ver problemas e preferir monogamia gera conflito; o indivíduo reinterpreta o inaceitável como tolerável ou liberdade alheia. Não é mentir para si: é humano.','Reduzir o conflito entre afeto, crenças e fatos'],
+ ['Normalização progressiva','Psicologia social','Episódios sucessivos, um por vez: o extraordinário deixa de parecer extraordinário quando chega aos poucos.','Tornar o extraordinário familiar'],
+ ['Desamparo aprendido','Martin Seligman','Se manifestar desconforto não altera nada, tentar parece inútil. Não é fraqueza nem falta de coragem, e não há evidência de que tenha ocorrido.','Reduzir a expectativa de que reagir adianta'],
+ ['Pertencimento e medo de exclusão','Psicologia social','Demo e Kami eram o centro da vida social dele. Sair custa uma pessoa, um melhor amigo, um grupo e uma identidade.','Elevar o custo social da ruptura'],
+ ['Invalidação e autoinvalidação','Psicologia clínica','Ser tratado como exagerado ou inseguro leva a desconfiar do próprio juízo. A distinção: respeitar a liberdade do outro não é abandonar os próprios limites.','Enfraquecer a confiança nos próprios limites'],
+ ['Sugestibilidade, a “hipnose” da Dra. Laís','Extensão satírica','Sem hipnose real. Interpretações repetidas e valorizadas são incorporadas: desconforto vira insegurança, saída vira exagero, tolerância vira maturidade.','Favorecer a incorporação de interpretações externas']];
+const w=M.map(()=>0);
+$('#mecanismos').innerHTML=M.map((m,i)=>`<article class="mec"><div><h3>${m[0]}</h3><span class="autor">${m[1]}</span></div><p>${m[2]}</p><label for="w${i}">Peso no caso <output id="wo${i}" for="w${i}">0/10</output><input id="w${i}" type="range" min="0" max="10" value="0" data-w="${i}"></label></article>`).join('');
+$('#modelo tbody').innerHTML=M.map((m,i)=>`<tr><td>${m[0]}</td><td>${m[3]}</td><td id="wt${i}">0/10</td></tr>`).join('');
+const ESTAGIOS=[[0,'Porta aberta. Nenhum morador detectado.'],[20,'Porta encostada. Ele olha para ela às vezes.'],[40,'Visitas frequentes à jaula.'],[60,'Já tem cama e travesseiro lá dentro.'],[80,'Mudança concluída. Defende a jaula.'],[95,'Estágio final: sem cadeado, só um morador. Falta entrar pelado.']];
+function jaula(p,txt){$('#nivel').textContent=p;$('#medidor').style.width=p+'%';$('#estado').textContent=txt||[...ESTAGIOS].reverse().find(x=>p>=x[0])[1];$('#porta').style.transform=`rotate(${-75+p*.75}deg)`;const m=$('#morador');m.setAttribute('opacity',p>=40?1:0);m.style.transform=`translateX(${p>=40?0:-30}px)`}
+$('#mecanismos').addEventListener('input',e=>{const r=e.target.closest('[data-w]');if(!r)return;const i=+r.dataset.w;w[i]=+r.value;$('#wo'+i).textContent=r.value+'/10';$('#wt'+i).textContent=r.value+'/10';jaula(Math.round(w.reduce((a,b)=>a+b)/70*100))});
+$('#pelado').onclick=()=>{jaula(100,'Ele entrou. Pelado. A jaula agora tem um morador.');if(!calmo){const p=$('#palco');p.classList.remove('treme');void p.offsetWidth;p.classList.add('treme')}};
+jaula(0);
+AUDIO.jaula=[faixa++,'Última faixa. A domesticação estaria completa quando a jaula já não precisasse de cadeado, apenas de um morador. O museu fecha às cinco da manhã, quando acaba a madrugada.'];
+AUDIO.paradoxo=[0,'Quatro perguntas, nenhuma resposta. Epicuro perguntava sobre deuses; o grupo pergunta sobre um rapaz e um Airbnb. A curadoria considera as duas questões igualmente difíceis.'];
+AUDIO.escolas=[0,'Oito escolas disputam a mesma jaula. Repare que nenhuma consultou o objeto de estudo. Isso, segundo a curadoria, é metodologia.'];
+AUDIO.loja=[0,'Você chegou à loja. Tudo está esgotado, inclusive a paciência de Gueba. Obrigado pela visita. A saída fica do lado de fora da jaula, se você quiser usá-la.'];
+{const ord=[];$$('[data-faixa]').forEach(b=>{const k=b.dataset.faixa;if(!ord.includes(k))ord.push(k)});ord.forEach((k,n)=>{AUDIO[k][0]=n+1});$$('[data-faixa]').forEach(b=>{b.lastChild.textContent='Faixa '+String(AUDIO[b.dataset.faixa][0]).padStart(2,'0')})}
+
+/* 7. missão */
+$$('.ms').forEach(c=>c.onchange=()=>{const n=$$('.ms:checked').length;$('#mres').textContent='Missão: '+Math.round(n/3*100)+'% concluída.'+(n===3?' Gueba Livre. (Gueba já estava livre, mas tudo bem.)':'')});
+
+/* 8. pesquisa */
+const Q=[['Diante de uma situação absurda, você…',['Analisa com Skinner','Acha que é lição de vida','Rende história pro grupo','Finge que não viu','Analisa a vida dos outros']],
+ ['Sua maior força é…',['Esperança infinita','Desapego','Estratégia','Ausência de reação','Memória para detalhes alheios']],
+ ['Na madrugada, você…',['Formula teorias','Medita','Anota tudo pra contar depois','Só observa, vazio','Debate o caso de novo até as 5h']]];
+const R=[1,3,4,6,7];let qa=[];
+function quiz(){const i=qa.length,b=$('#quiz');
+ if(i>=Q.length){const c=[0,0,0,0,0];qa.forEach(a=>c[a]++);const h=H[R[c.indexOf(Math.max(...c))]];b.innerHTML=`<p class="q">Resultado: você é a Escola ${h[1]}.</p><p>${h[3]}</p><div class="acoes"><button class="btn escuro" id="refaz">Refazer pesquisa</button><a class="btn escuro" href="#escolas" id="ver">Ver a escola</a></div>`;$('#refaz').onclick=()=>{qa=[];quiz();$('#quiz button').focus()};$('#ver').onclick=()=>escola(R[c.indexOf(Math.max(...c))],true);return}
+ b.innerHTML=`<p class="q">${Q[i][0]}</p><div class="opcoes">${Q[i][1].map((o,j)=>`<button data-o="${j}">${o}</button>`).join('')}</div><p class="passo">Pergunta ${i+1} de ${Q.length}</p>`;
+ $$('[data-o]',b).forEach(x=>x.onclick=()=>{qa.push(+x.dataset.o);quiz();const f=$('#quiz button');if(f)f.focus()})}
+quiz();
+
+/* 9. reclamações */
+$('#rbtn').onclick=()=>{const t=$('#rsp');if(!t.value.trim()){aviso('O livro não aceita reclamações em branco. Nem o silêncio de Gueba.');t.focus();return}t.value='';aviso('Reclamação arquivada. Prazo de análise: 30 madrugadas.')};
+
+/* 11. arquivo */
+const HS=[['30 nov 2026','Lucas Pessoa','Adiciona a ala da jaula. “agora vai”'],['29 nov 2026','Saymon','Reverte edição do Renan. “isso aqui é ciência”'],['28 nov 2026','Renan Sobral','Cria a Escola do Sodomizado'],['27 nov 2026','José Paulo','Corrige relato da festa (era pior)'],['26 nov 2026','Mariana','Adiciona fonte: “eu avisei”']];
+$('#registro').innerHTML=HS.map(h=>`<li><time>${h[0]}</time><div>${h[1]}<small>${h[2]}</small></div></li>`).join('');
+$('#mesa').innerHTML=`<li><b>Saymon:</b> a sala do Airbnb precisa de fonte.<ul><li><b>Lucas:</b> a fonte é a nossa imaginação.</li><li><b>Renan:</b> imaginação não é fonte confiável. Ainda assim, apoio.</li></ul></li><li><b>José Paulo:</b> proponho fundir Egrégora e Pobre Criatura.<ul><li><b>Saymon:</b> discordo. Egrégora é superior.</li></ul></li><li><b>Anônimo:</b> o Gueba sabe que existe essa exposição?<ul><li><b>Lucas:</b> a história saiu dos homens, mas ele saiu da história. Nunca saberemos.</li></ul></li>`;
+
+/* 12. catálogo */
+const cat=()=>$$('#tecnico details');
+$('#pall').onclick=()=>cat().forEach(d=>d.open=true);$('#pnone').onclick=()=>cat().forEach(d=>d.open=false);
+const DC=['Aceito com correções madrugais','Rejeitado, mas com carinho','Aceito, desde que o Gueba concorde','Enviado a outra madrugada'];
+$('#dec').onclick=()=>{$('#decv').textContent=DC[Math.random()*DC.length|0]};
+const imprimir=()=>{cat().forEach(d=>d.open=true);document.body.classList.add('so-catalogo');print()};
+$('#imprimir').onclick=imprimir;
+addEventListener('afterprint',()=>document.body.classList.remove('so-catalogo'));
+addEventListener('beforeprint',()=>cat().forEach(d=>d.open=true));
+
+/* links diretos e segredos */
+function rota(){const m=location.hash.match(/^#escola-(.+)$/);if(m){const i=H.findIndex(h=>h[0]===m[1]);if(i>=0){escola(i);$('#escolas').scrollIntoView()}}}
+addEventListener('hashchange',rota);rota();
+let kb='';addEventListener('keydown',e=>{if(/input|textarea|select/i.test(e.target.tagName))return;kb=(kb+e.key).slice(-5).toLowerCase();if(kb==='jaula'){jaula(100,'Código secreto: a jaula não precisa de cadeado.');$('#instalacao').scrollIntoView()}});
+let lc=0;$('#marca').onclick=()=>{if(++lc>=5){lc=0;document.body.style.filter=document.body.style.filter?'':'grayscale(1)';aviso('Modo Radiohead: Gueba está no quarto ao lado.')}};
 </script>
 </body>
 </html>
